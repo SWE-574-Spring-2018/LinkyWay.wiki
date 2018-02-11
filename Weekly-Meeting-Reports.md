@@ -8,3 +8,5 @@ Each meeting during project should be documented according to a regular template
 * Determined Tasks: After each meeting specific tasks should be determined and these tasks should be assigned to specific contributors.
 
 The information related with the specific meetings can be found below.
+
+### Meeting #1
