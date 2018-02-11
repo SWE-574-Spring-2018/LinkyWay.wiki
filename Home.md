@@ -4,7 +4,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Quick navigation
 
-| About                      | Project Information             | Setup Guide          | Technical Documentation                  |
+| About **ProjectName**      | Project Information             | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
 | [About](Project-Overview) | [Project Information](Project-Information) | [Setup Guide](Setup-Guide) | [Technical Documentation](Technical-Documentation)|
