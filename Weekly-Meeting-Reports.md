@@ -10,3 +10,6 @@ Each meeting during project should be documented according to a regular template
 The information related with the specific meetings can be found below.
 
 ### Meeting #1
+
+| Date   |      11.2.2018      |
+| Time Interval   |      12:30 - 14:30      |
