@@ -1,8 +1,8 @@
 Each meeting during project should be documented according to a regular template decided. Meeting notes should cover the information below.
 
-Date
-Time Interval: The time interval meeting took place.
-Location
-Meeting Objective: A brief description of the objective of the meeting.
-Decisions: Brief descriptions of the desicions made on the meeting.
-Determined Tasks: After each meeting specific tasks should be determined and these tasks should be assigned to specific contributors.
+* Date
+* Time Interval: The time interval meeting took place.
+* Location
+* Meeting Objective: A brief description of the objective of the meeting.
+* Decisions: Brief descriptions of the desicions made on the meeting.
+* Determined Tasks: After each meeting specific tasks should be determined and these tasks should be assigned to specific contributors.
