@@ -1,1 +1,1 @@
-Project Overview goes here.
+Short project description goes here.
