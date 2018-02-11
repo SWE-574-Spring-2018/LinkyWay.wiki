@@ -1,1 +1,1 @@
-Weekly-Meeting-Reports
+Each meeting during project should be documented according to a regular template decided. Meeting notes should cover the information below.
