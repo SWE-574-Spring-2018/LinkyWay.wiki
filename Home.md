@@ -2,9 +2,9 @@ Welcome to **ProjectName**.
 
 This wiki is the main source of documentation for **developers** working with (or contributing to) the **ProjectName** project. 
 
-## Quick navigation
+## Quick Navigation
 
-| About **ProjectName**      | Project Information             | Setup Guide          | Technical Documentation                  |
+| About                      | Project Information             | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
 | [About](Project-Overview) | [Project Information](Project-Information) | [Setup Guide](Setup-Guide) | [Technical Documentation](Technical-Documentation)|
