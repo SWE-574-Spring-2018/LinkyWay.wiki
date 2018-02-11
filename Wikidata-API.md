@@ -16,5 +16,22 @@ Items in Wikidata consist of four main components:
 ![Wikidata Data Model](https://upload.wikimedia.org/wikipedia/commons/a/ae/Datamodel_in_Wikidata.svg)
 
 # Data Access via API
-Wikidata is a central storage repository that can be accessed by anyone. There are a number of ways to access Wikidata using built-in tools, external tools, or programming interfaces. We will focus mainly on the public API.
+Wikidata is a central storage repository that can be accessed by anyone. There are a number of ways to access Wikidata using built-in tools, external tools, or programming interfaces. We will focus mainly on the public API. There is an extensive set of guidelines provided for API consumers:
 
+[Query API Page](https://www.mediawiki.org/wiki/API:Query) for metadata queries.
+
+[Wikibase API Page](https://www.mediawiki.org/wiki/Wikibase/API) for entity filtering.
+
+[Wikibase API Datamodel](https://www.mediawiki.org/wiki/Wikibase/DataModel/JSON) for a detailed explanation of the Wikibase datamodel.
+
+[Wikibase API Documentation](https://www.wikidata.org/w/api.php?action=help&modules=main) for details of the API usage.
+
+
+
+In addition to the documentation above, there are several tools to get familiar with the Wikidata API:
+
+[API Sandbox](https://www.mediawiki.org/wiki/Special:ApiSandbox) for playing with the API.
+
+[Wikidata Toolkit](https://www.mediawiki.org/wiki/Wikidata_Toolkit) for a client library in Java.
+
+[Wikidata Toolkit Examples](https://github.com/Wikidata/Wikidata-Toolkit-Examples) for show cases of the Wikidata Toolkit.
