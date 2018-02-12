@@ -19,7 +19,7 @@ since_id | Returns results with an ID greater than (that is, more recent than) t
 max_id | Returns results with an ID less than (that is, older than) or equal to the specified ID.
 include_entities | The entities node will not be included when set to false.
 
-### Response
+### Example Response
 ```json
 {
   "statuses": [
