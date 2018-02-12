@@ -437,3 +437,4 @@ include_entities | The entities node will not be included when set to false.
   }
 }
 ```
+Detailed information can be found [here](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets.html)
