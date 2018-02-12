@@ -22,3 +22,9 @@ Location| Simit Sarayı Hisarüstü
 * Determining weekly meeting date and time
 * Determining tasks and assignees
 * Discussing briefly about the tools and project management
+
+### Decisions
+
+* Every Saturday at 13:00 group meeting should took place
+* If there is someone who cannot attend on Saturday, he could inform the group one week before the meeting and the meeting for that week should take place on Tuesday
+* Discussing briefly about the tools and project management
