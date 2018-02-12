@@ -43,7 +43,7 @@ Research on Twitter API & Wikidata API | All
 Wiki Home Page Creation | Hüseyin Kılıç
 Wiki Page for Time Tracking and Effort | Salih Demir
 Wiki Page for Project Technical Stack (Technologies to be Used e.g java8, android5, intellij idea) | Nedim Azgari
-Wiki Page for guidelines and policies (conventions & code review & pr merge policy etc) | Salih Demir
-Wiki Page for issue management policy & definition of done | Duran Serkan Kılıç
-Wiki Page for weekly meeting notes and weekly status report | Ahmet Can Ersöz
-Wiki Page for research tasks | Hüseyin Kılıç
+Wiki Page for Guidelines and Policies (Conventions & Code Review & Pr Merge Policy etc) | Salih Demir
+Wiki Page for Issue Management Policy & Definition of Done | Duran Serkan Kılıç
+Wiki Page for Weekly Meeting Notes and Weekly Status Report | Ahmet Can Ersöz
+Wiki Page for Research Tasks | Hüseyin Kılıç
