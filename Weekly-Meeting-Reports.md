@@ -21,3 +21,4 @@ Location| Simit Sarayı Hisarüstü
 
 * Determining weekly meeting date and time
 * Determining tasks and assignees
+* Discussing briefly about the tools and project management
