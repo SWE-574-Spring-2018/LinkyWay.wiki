@@ -31,3 +31,19 @@ Location| Simit Sarayı Hisarüstü
 * If there is someone who cannot attend on Saturday, he could inform the group members one week before the meeting and the meeting for that week should take place on Tuesday.
 * On the meeting the tasks should be determined and assigned to specific contributors.
 * The project should be divided into 5 main topics like backend or mobile. Each member should be responsible for one of these topics. He should manage the development of the topic by assigning and following tasks, integrating these tasks to project.
+
+### Determined Tasks
+
+Task | Assignee
+------------ | -------------
+organization & repository creation | Huseyin
+github project page & issue creation & tag customization | Serkan 
+detailed readme preparation | Nedim
+research on twitter API & wikidata API | all
+wiki home page creation | Huseyin
+wiki page for time tracking and effort | Salih 
+wiki page for project technical stack (technologies to be used e.g java8, android5, intellij idea) | Nedim
+wiki page for guidelines and policies (conventions & code review & pr merge policy etc) | Salih 
+wiki page for issue management policy & definition of done | Serkan
+wiki page for weekly meeting notes and weekly status report | Ahmet
+wiki page for research tasks | Huseyin
