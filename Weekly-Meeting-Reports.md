@@ -9,7 +9,7 @@ Each meeting during project should be documented according to a regular template
 
 The information related with the specific meetings can be found below.
 
-### Meeting #1
+# Meeting #1
 
 Item | Information
 ------------ | -------------
@@ -17,6 +17,6 @@ Date | 11.2.2018
 Time Interval | 12:30 - 14:30
 Location| Simit Sarayı Hisarüstü
 
-# Meeting Objectives
+### Meeting Objectives
 
 * Deciding weekly meeting date and time
