@@ -16,5 +16,4 @@ Item | Information
 Date | 11.2.2018
 Time Interval | 12:30 - 14:30
 Location| Simit Sarayı Hisarüstü
-Meeting Objectives| - First Decisions
--Initial Setup
+Meeting Objective | Discussin
