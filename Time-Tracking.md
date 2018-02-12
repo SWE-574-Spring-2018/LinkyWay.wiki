@@ -13,7 +13,7 @@
 | Salih Demir | 5 hours | 5 hours | 1 task opened, 4 tasks closed. |
 | **Overall** | **25 hours** | **25 hours** | **5 task opened, 20 tasks closed.** |
 
-||-----------------------------------Overall Duration Comparison-----------------------------------|
+||---------------------------Overall Duration Comparison-------------------------|
 |---|---|
 | Estimated Duration | <img width="50%" height="10" src="https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/blob/master/common/media/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="100%" height="10" src="https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/blob/master/common/media/v_progress_actual_duration.svg"> |
