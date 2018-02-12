@@ -11,7 +11,5 @@ The information related with the specific meetings can be found below.
 
 ### Meeting #1
 
- | 
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+Date: 11.2.2018<br />
+Time Interval: 12:30 - 14:30
