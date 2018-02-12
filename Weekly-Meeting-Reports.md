@@ -25,6 +25,7 @@ Location| Simit Sarayı Hisarüstü
 
 ### Decisions
 
-* Every Saturday at 13:00 group meeting should took place
-* If there is someone who cannot attend on Saturday, he could inform the group one week before the meeting and the meeting for that week should take place on Tuesday
-* Discussing briefly about the tools and project management
+* Every Saturday at 13:00 group meeting should took place.
+* If there is someone who cannot attend on Saturday, he could inform the group members one week before the meeting and the meeting for that week should take place on Tuesday.
+* On the meeting the tasks should be determined and assigned to specific contributors.
+* The project should be divided into 5 main topics like backend or mobile. Each member should be responsible for one of these topics. He should manage the development of the topic by assigning and following tasks, integrating these tasks to project.
