@@ -2,6 +2,7 @@
   <img width="259" height="143" src="https://raw.githubusercontent.com/SWE-574-Spring-2018/Spring2018-SWE574/master/common/media/img_hero.png">
 </p>
 
+ <img width="100%" height="10" src="https://raw.githubusercontent.com/SWE-574-Spring-2018/Spring2018-SWE574/master/common/media/img_hero.png">
 
 >### Week One
 
