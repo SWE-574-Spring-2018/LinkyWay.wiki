@@ -36,14 +36,14 @@ Location| Simit Sarayı Hisarüstü
 
 Task | Assignee
 ------------ | -------------
-organization & repository creation | Huseyin
-github project page & issue creation & tag customization | Serkan 
-detailed readme preparation | Nedim
-research on twitter API & wikidata API | all
-wiki home page creation | Huseyin
-wiki page for time tracking and effort | Salih 
-wiki page for project technical stack (technologies to be used e.g java8, android5, intellij idea) | Nedim
-wiki page for guidelines and policies (conventions & code review & pr merge policy etc) | Salih 
-wiki page for issue management policy & definition of done | Serkan
-wiki page for weekly meeting notes and weekly status report | Ahmet
-wiki page for research tasks | Huseyin
+organization & repository creation | Hüseyin Kılıç
+github project page & issue creation & tag customization | Duran Serkan Kılıç
+detailed readme preparation | Nedim Azgari
+research on twitter API & wikidata API | All
+wiki home page creation | Hüseyin Kılıç
+wiki page for time tracking and effort | Salih Demir
+wiki page for project technical stack (technologies to be used e.g java8, android5, intellij idea) | Nedim Azgari
+wiki page for guidelines and policies (conventions & code review & pr merge policy etc) | Salih Demir
+wiki page for issue management policy & definition of done | Duran Serkan Kılıç
+wiki page for weekly meeting notes and weekly status report | Ahmet Can Ersöz
+wiki page for research tasks | Hüseyin Kılıç
