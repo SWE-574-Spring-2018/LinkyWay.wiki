@@ -2,8 +2,6 @@
   <img width="259" height="143" src="https://raw.githubusercontent.com/SWE-574-Spring-2018/Spring2018-SWE574/master/common/media/img_hero.png">
 </p>
 
- <img width="100%" height="10" src="https://raw.githubusercontent.com/SWE-574-Spring-2018/Spring2018-SWE574/master/common/media/img_hero.png">
-
 >### Week One
 
 |  | Estimated Duration | Actual Duration | Status |
@@ -15,8 +13,10 @@
 | Salih Demir | 5 hours | 5 hours | 1 task opened, 4 tasks closed. |
 | **Overall** | **25 hours** | **25 hours** | **5 task opened, 20 tasks closed.** |
 
-`Additional notes...`
-
+||-----------------------------------Overall Duration Comparison-----------------------------------|
+|---|---|
+| Estimated Duration | <img width="50%" height="10" src="https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/blob/master/common/media/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="100%" height="10" src="https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/blob/master/common/media/v_progress_actual_duration.svg"> |
 
 >### Week Two
 
@@ -28,5 +28,3 @@
 | Nedim Azgari | | |
 | Salih Demir | | |
 | **Overall** | | |
-
-`Additional notes...`
