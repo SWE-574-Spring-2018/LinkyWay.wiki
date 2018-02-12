@@ -19,4 +19,5 @@ Location| Simit Sarayı Hisarüstü
 
 ### Meeting Objectives
 
-* Deciding weekly meeting date and time
+* Determining weekly meeting date and time
+* Determining tasks and assignees
