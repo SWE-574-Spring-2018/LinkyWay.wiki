@@ -19,6 +19,9 @@ since_id | Returns results with an ID greater than (that is, more recent than) t
 max_id | Returns results with an ID less than (that is, older than) or equal to the specified ID.
 include_entities | The entities node will not be included when set to false.
 
+### Example Request
+GET https://api.twitter.com/1.1/search/tweets.json?q=%23freebandnames&since_id=24012619984051000&max_id=250126199840518145&result_type=mixed&count=4
+
 ### Example Response
 ```json
 {
