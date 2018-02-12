@@ -11,6 +11,8 @@ The information related with the specific meetings can be found below.
 
 # Meeting #1
 
+### General Information
+
 Item | Information
 ------------ | -------------
 Date | 11.2.2018
