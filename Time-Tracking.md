@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="259" height="143" src="https://raw.githubusercontent.com/SWE-574-Spring-2018/Spring2018-SWE574/master/common/media/img_hero.png">
+  <img width="259" height="143" src="../images/img_hero.png">
 </p>
 
 >### Week One
@@ -15,8 +15,8 @@
 
 ||---------------------------Overall Duration Comparison-------------------------|
 |---|---|
-| Estimated Duration | <img width="50%" height="10" src="https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/blob/master/common/media/v_progress_estimated_duration.svg"> |
-| Actual Duration | <img width="100%" height="10" src="https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/blob/master/common/media/v_progress_actual_duration.svg"> |
+| Estimated Duration | <img width="50%" height="10" src="../images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="100%" height="10" src="../images/v_progress_actual_duration.svg"> |
 
 >### Week Two
 
