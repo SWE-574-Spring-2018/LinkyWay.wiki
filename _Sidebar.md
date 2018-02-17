@@ -6,9 +6,8 @@
 
 ## Weekly Reports
 
-[Weekly LectureReports](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Lecture-Notes)
+[Weekly Lecture Notes](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Lecture-Notes)
 
-[Weekly MeetingReports](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Meeting-Reports)
+[Weekly Meeting Report](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Meeting-Reports)
 
-[Weekly Status Reports](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Status-Report)
-
+[Weekly Status Report](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Status-Report)
