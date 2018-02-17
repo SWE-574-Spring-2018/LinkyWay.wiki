@@ -26,9 +26,9 @@
 
 >Salih Demir
   * __Description:__
-    1. Project Standards page is created and titles for coding standards and issue tracking standards are added.
-    2. 'Time Tracking' page is created to track duration spent on working on the project for both personal and team effort.
-    3. 'Effort Tracking' page is created to track personal effort.
+    1.Project Standards page is created and titles for coding standards and issue tracking standards are added.
+    2.'Time Tracking' page is created to track duration spent on working on the project for both personal and team effort.
+    3.'Effort Tracking' page is created to track personal effort.
   * __Category:__ ....
   * __Status:__ ....
 
@@ -57,7 +57,7 @@
   * __Status:__ ....
 
 >Salih Demir
-  * __Description:__ ....
+  * __Description:__ Coding conventions are added for the target development platforms.
   * __Category:__ ....
   * __Status:__ ....
 
