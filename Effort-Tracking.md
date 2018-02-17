@@ -26,13 +26,12 @@
 
 >Salih Demir
   * __Description:__
-    1.Project Standards page is created and titles for coding standards and issue tracking standards are added.
-    2.'Time Tracking' page is created to track duration spent on working on the project for both personal and team effort.
-    3.'Effort Tracking' page is created to track personal effort.
-  * __Category:__ ....
-  * __Status:__ ....
-
-`Additional notes...`
+    1. Project Standards page is created and titles for coding standards and issue tracking standards are added.
+    2. 'Time Tracking' page is created to track duration spent on working on the project for both personal and team effort.
+    3. 'Effort Tracking' page is created to track personal effort.
+    4. The markdown language is analyzed to create better customized pages.
+  * __Category:__ Research, Documentation
+  * __Status:__ The team is targeted to initialize GitHub repository and I was assigned to create pages for time and effort tracking. All required tasks assigned to me are done.
 
 ## Week 2 (12.02.2018 - 18.02.2018)
 
@@ -57,8 +56,14 @@
   * __Status:__ ....
 
 >Salih Demir
-  * __Description:__ Coding conventions are added for the target development platforms.
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__
+    1. Coding conventions are added for the target development platforms.
+    2. Time tracking page is updated with more visualized tracking table.
+    3. Wiki pages are refactored with more precise side bar and home page.
+    4. Custom sidebar is added to display weekly content and research.
+    5. Wiki repository is cloned and images in the project repository moved to the wiki repository.
+    6. Titles in the 'README.md' file are updated.
+  * __Category:__ Research, Documentation, Enhancement
+  * __Status:__ The team is targeted to brainstorm the aim and features of the project and update GitHub repository according to the changing needs. I was assigned to document the project standards related to coding conventions. All required tasks assigned to me are done.
 
 `Additional notes...`
