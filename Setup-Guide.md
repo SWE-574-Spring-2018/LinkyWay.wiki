@@ -1,1 +1,1 @@
-Setup guide goes here (Nedim).
+Setup guide goes here.
