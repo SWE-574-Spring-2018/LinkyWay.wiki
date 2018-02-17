@@ -2,7 +2,6 @@
   <img width="143" height="143" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/img_hard_work.png">
 </p>
 
-
 ## Week 1 (05.02.2018 - 11.02.2018)
 
 >Ahmetcan Ersöz
@@ -26,7 +25,10 @@
   * __Status:__ ....
 
 >Salih Demir
-  * __Description:__ ....
+  * __Description:__
+    1. Project Standards page is created and titles for coding standards and issue tracking standards are added.
+    2. 'Time Tracking' page is created to track duration spent on working on the project for both personal and team effort.
+    3. 'Effort Tracking' page is created to track personal effort.
   * __Category:__ ....
   * __Status:__ ....
 
