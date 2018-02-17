@@ -1,1 +1,0 @@
-Issue management policy goes here.
