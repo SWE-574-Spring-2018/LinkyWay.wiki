@@ -1,0 +1,18 @@
+**1)** User shall be able to login to system.
+* **1.1)** User shall be able to login to system via Twitter.
+
+**2)** User shall create new nodes.
+* **2.1)** User shall provide a node name in order to create a new node.
+* **2.2)** System shall not permit duplicate node names.
+* **2.3)** User shall be able to search previously created nodes.  
+* **2.4)** User shall be able to see node's creator's Twitter account.  
+
+**3)** User shall create new edges.
+* **3.1)** User shall be able to create an edge between two different nodes.
+* **3.2)** User shall be able to define direction of an edge that is created by him/her.
+* **3.3)** User shall select Wikidata property or other while creating the edge.
+  * **3.3.1)** The user shall select one of the properties of Wikidata to define the edge if s/he selects Wikidata property as the edge type.
+  * **3.3.2)** The user provide free text to define the edge if s/he selects other as the edge type.
+* **3.4)** The system shall prevent creation of the edges between same nodes with same direction and same property or free text.
+
+**3)** User shall be able to annotate nodes using Wikidata.
