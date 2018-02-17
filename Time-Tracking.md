@@ -1,13 +1,17 @@
+<p align="center">
+  <img width="259" height="143" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/img_hero.png">
+</p>
+
 >### Week One
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
-| Ahmetcan Ersöz | hours | hours | task opened, tasks closed. |
-| Duran Serkan | hours | hours | task opened, tasks closed. |
-| Hüseyin Kılıç | hours | hours | task opened, tasks closed. |
-| Nedim Azgari | hours | hours | task opened, tasks closed. |
-| Salih Demir | 3 hours | 3 hours | 2 task opened, 2 tasks closed. |
-| **Overall** | **3 hours** | **3 hours** | **2 tasks opened, 2 tasks closed.** |
+| Ahmetcan Ersöz | hours | hours | task opened, tasks closed.|
+| Duran Serkan | hours | hours | task opened, tasks closed.|
+| Hüseyin Kılıç | hours | hours | task opened, tasks closed.|
+| Nedim Azgari | hours | hours | task opened, tasks closed.|
+| Salih Demir |3 hours|3 hours|2 task opened, 2 tasks closed.|
+| **Overall** |**3 hours**|**3 hours**|**2 tasks opened, 2 tasks closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
@@ -23,8 +27,8 @@
 | Duran Serkan | hours | hours | task opened, tasks closed. |
 | Hüseyin Kılıç | hours | hours | task opened, tasks closed. |
 | Nedim Azgari | hours | hours | task opened, tasks closed. |
-| Salih Demir | 3 hours | 6 hours | 1 task opened, 1 tasks closed. |
-| **Overall** | **3 hours** | **6 hours** | **1 task opened, 1 task closed.** |
+| Salih Demir |3 hours |6 hours |1 task opened, 1 tasks closed.|
+| **Overall** |**3 hours**|**6 hours**|**1 task opened, 1 task closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
