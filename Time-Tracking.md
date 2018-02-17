@@ -15,7 +15,7 @@
 
 ||Overall Comparison In Hours|
 |---|---|
-|*1…10*|[[images/img_timeline.png]]|
+||[[images/img_timeline.png]]|
 | Estimated Duration | <img width="30%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="30%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
@@ -32,6 +32,6 @@
 
 ||Overall Comparison In Hours|
 |---|---|
-|*1…10*|[[images/img_timeline.png]]|
+||[[images/img_timeline.png]]|
 | Estimated Duration | <img width="40%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="50%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
