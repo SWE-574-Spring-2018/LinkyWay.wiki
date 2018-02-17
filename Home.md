@@ -4,7 +4,7 @@ This wiki is the main source of documentation for developers working with (or co
 
 ## Quick Navigation
 
-|[Project Standards ](Project-Standards) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/ic_database.png">|[Setup Guide](Setup-Guide) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/ic_users.png">|[Technical Documentation](Technical-Documentation) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/ic_tools.png">|
+|[Project Standards](Project-Standards) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/ic_database.png">|[Setup Guide](Setup-Guide) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/ic_users.png">|[Technical Documentation](Technical-Documentation) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/ic_tools.png">|
 |---|---|---|
 | About the open-source project and standards to follow | A step-by-step guide to running the project | Detailed technical documentation of the project its sub-systems |
 
