@@ -6,25 +6,32 @@
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
-| Ahmetcan Ersöz | 5 hours | 5 hours | 1 task opened, 4 tasks closed. |
-| Duran Serkan | 5 hours | 5 hours | 1 task opened, 4 tasks closed. |
-| Hüseyin Kılıç | 5 hours | 5 hours | 1 task opened, 4 tasks closed. |
-| Nedim Azgari | 5 hours | 5 hours | 1 task opened, 4 tasks closed. |
-| Salih Demir | 5 hours | 5 hours | 1 task opened, 4 tasks closed. |
-| **Overall** | **25 hours** | **25 hours** | **5 task opened, 20 tasks closed.** |
+| Ahmetcan Ersöz | hours | hours | task opened, tasks closed. |
+| Duran Serkan | hours | hours | task opened, tasks closed. |
+| Hüseyin Kılıç | hours | hours | task opened, tasks closed. |
+| Nedim Azgari | hours | hours | task opened, tasks closed. |
+| Salih Demir | 3 hours | 3 hours | 2 task opened, 2 tasks closed. |
+| **Overall** | **3 hours** | **3 hours** | **2 tasks opened, 2 tasks closed.** |
 
-|Overall Duration Comparison|[[images/img_timeline.png]]|
+||Overall Comparison In Hours|
 |---|---|
-| Estimated Duration | <img width="50%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
-| Actual Duration | <img width="100%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+|*1…10*|[[images/img_timeline.png]]|
+| Estimated Duration | <img width="30%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="30%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
 >### Week Two
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
-| Ahmetcan Ersöz | | | |
-| Duran Serkan | | |
-| Hüseyin Kılıç | | |
-| Nedim Azgari | | |
-| Salih Demir | | |
-| **Overall** | | |
+| Ahmetcan Ersöz | hours | hours | task opened, tasks closed. |
+| Duran Serkan | hours | hours | task opened, tasks closed. |
+| Hüseyin Kılıç | hours | hours | task opened, tasks closed. |
+| Nedim Azgari | hours | hours | task opened, tasks closed. |
+| Salih Demir | 3 hours | 5 hours | 1 task opened, 1 tasks closed. |
+| **Overall** | **3 hours** | **5 hours** | **1 task opened, 1 task closed.** |
+
+||Overall Comparison In Hours|
+|---|---|
+|*1…10*|[[images/img_timeline.png]]|
+| Estimated Duration | <img width="40%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="50%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
