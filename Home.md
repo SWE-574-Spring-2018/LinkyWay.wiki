@@ -4,7 +4,7 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Quick Navigation
 
-|<p>[Project Standards ](Project-Standards) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/help.png"></p>|<p>[Setup Guide](Setup-Guide) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/users.png"></p>|<p>[Technical Documentation](Technical-Documentation) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/tools.png"></p>|
+|[Project Standards ](Project-Standards) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/help.png">|[Setup Guide](Setup-Guide) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/users.png">|[Technical Documentation](Technical-Documentation) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/tools.png">|
 |---|---|---|
 | About the open-source project and standards to follow | A step-by-step guide to running **WikiLinks** | Detailed technical documentation on **WikiLinks** and its sub-systems |
 
