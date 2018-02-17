@@ -4,10 +4,8 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Quick Navigation
 
-| Project Standards | Setup Guide | Technical Documentation |
+|<p align="center" style="margin-bottom:0px">[Project Standards ](Project-Standards) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/help.png"></p>|<p align="center">[Setup Guide](Setup-Guide) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/users.png"></p>|<p align="center">[Technical Documentation](Technical-Documentation) <img width="17" height="17" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/tools.png"></p>|
 |---|---|---|
-| <p align="center"><img src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/help.png"></p> | <p align="center"><img src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/users.png"></p> | <p align="center"><img src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/tools.png"></p> |
-| [Project Standards ](Project-Standards ) | [Setup Guide](Setup-Guide) | [Technical Documentation](Technical-Documentation)|
 | About the open-source project and standards to follow | A step-by-step guide to running **WikiLinks** | Detailed technical documentation on **WikiLinks** and its sub-systems |
 
 ## Project Overview
