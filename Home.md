@@ -4,11 +4,11 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Quick Navigation
 
-| Project Information | Setup Guide | Technical Documentation |
+| Project Standards | Setup Guide | Technical Documentation |
 |---|---|---|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [Project Information](Project-Information) | [Setup Guide](Setup-Guide) | [Technical Documentation](Technical-Documentation)|
-| About the open-source project and how to contribute | A step-by-step guide to running **ProjectName** | Detailed technical documentation on **ProjectName** and its sub-systems |
+| [Project Standards ](Project-Information) | [Setup Guide](Setup-Guide) | [Technical Documentation](Technical-Documentation)|
+| About the open-source project and standards to follow | A step-by-step guide to running **ProjectName** | Detailed technical documentation on **ProjectName** and its sub-systems |
 
 ## Project Overview
 
