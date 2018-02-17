@@ -4,12 +4,18 @@ This wiki is the main source of documentation for **developers** working with (o
 
 ## Quick Navigation
 
-| About                      | Project Information             | Setup Guide          | Technical Documentation                  |
-|----------------------------|---------------------------------|-------------------------------|---------------------------|
+| Project Information | Setup Guide | Technical Documentation |
+|---|---|---|---|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [About](Project-Overview) | [Project Information](Project-Information) | [Setup Guide](Setup-Guide) | [Technical Documentation](Technical-Documentation)|
-| Introducing **ProjectName** - why we built it and what it does | About the open-source project and how to contribute | A step-by-step guide to running **ProjectName** | Detailed technical documentation on **ProjectName** and its sub-systems |
+| [Project Information](Project-Information) | [Setup Guide](Setup-Guide) | [Technical Documentation](Technical-Documentation)|
+| About the open-source project and how to contribute | A step-by-step guide to running **ProjectName** | Detailed technical documentation on **ProjectName** and its sub-systems |
 
 ## Questions or need help?
 
-Check out our [[Contact]] page to get in touch.
+If you spot a bug, then please raise an issue in our main GitHub project; likewise if you have developed a cool new feature or improvement in your **ProjectName** fork, then send us a pull request!
+
+## Email
+
+**community@projectname.com**
+
+If you want to talk directly to us (e.g. about a potential new feature), email is the easiest way.
