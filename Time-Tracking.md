@@ -1,7 +1,3 @@
-<p align="center">
-  <img width="259" height="143" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/img_hero.png">
-</p>
-
 >### Week One
 
 |  | Estimated Duration | Actual Duration | Status |
