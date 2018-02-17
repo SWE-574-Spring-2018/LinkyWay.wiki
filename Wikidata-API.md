@@ -14,6 +14,7 @@ Items in Wikidata consist of four main components:
 1. _Statements_: Concepts, topics, and objects related with an item is stored using statements. Statements are represented by property-value pairs (e.g `label: Earth, property: highest point, value: Mount Everest`). Properties have a P followed by a number, such as with _educated at_ `P69`.
 
 ![Wikidata Data Model](https://upload.wikimedia.org/wikipedia/commons/a/ae/Datamodel_in_Wikidata.svg)
+Image Reference: [Wikidata.org](https://www.wikidata.org/wiki/Wikidata:Introduction#/media/File:Datamodel_in_Wikidata.svg)
 
 # Data Access via API
 Wikidata is a central storage repository that can be accessed by anyone. There are a number of ways to access Wikidata using built-in tools, external tools, or programming interfaces. We will focus mainly on the public API. There is an extensive set of guidelines provided for API consumers:
