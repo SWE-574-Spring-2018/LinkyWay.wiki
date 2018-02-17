@@ -1,6 +1,6 @@
 Welcome to **LinkyWay**.
 
-This wiki is the main source of documentation for **developers** working with (or contributing to) the **LinkyWay** project.
+This wiki is the main source of documentation for developers working with (or contributing to) the **LinkyWay** project.
 
 ## Quick Navigation
 
