@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="143" height="143" src="../images/img_hard_work.png">
+  <img width="143" height="143" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/img_hard_work.png">
 </p>
 
 
