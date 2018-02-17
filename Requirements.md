@@ -11,8 +11,8 @@
 * **3.1)** User shall be able to create an edge between two different nodes.
 * **3.2)** User shall be able to define direction of an edge that is created by him/her.
 * **3.3)** User shall select Wikidata property or other while creating the edge.
-  * **3.3.1)** The user shall select one of the properties of Wikidata to define the edge if s/he selects Wikidata property as the edge type.
-  * **3.3.2)** The user provide free text to define the edge if s/he selects other as the edge type.
-* **3.4)** The system shall prevent creation of the edges between same nodes with same direction and same property or free text.
+  * **3.3.1)** The user shall select one of the properties from Wikidata to define the edge if s/he selects Wikidata property as an edge type.
+  * **3.3.2)** The user shall provide free text to define the edge if s/he selects other as the edge type.
+* **3.4)** The system shall prevent creation of the edges between same nodes with same direction and same property.
 
-**3)** User shall be able to annotate nodes using Wikidata.
+**4)** User shall be able to annotate nodes using Wikidata.
