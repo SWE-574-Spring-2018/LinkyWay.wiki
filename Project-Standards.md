@@ -54,3 +54,13 @@ Sample commit message: _BE-101_Login Service Implementation_login panel implemen
 * Each contributor will be working on the same repository. No additional fork is needed.
 * **Master** branch will be the only source for release and deployment. 
 * Before starting implementation of a new feature or a bug fix, first a new remote branch should be created from the **master** branch in the main repository. Branch names should be short yet self-explanatory, and should start by an appropriate prefix value like **feature** or **bugfix**. E.g _feature/login_service_implementation_, _bugfix/login_redirection_error_. 
+
+### Creating a pull request
+* Pull requests are used to notify repository owners about changes you've applied on your branch. 
+* **Master** branch is the upstream branch in which all code changes should be gathered. By creating a pull request, you ask for permission to merge your changes in a custom branch to the **master** branch. 
+* Following the PR creation, PR owner can ask repository owners for PR review (see [pull request reviews](https://help.github.com/articles/about-pull-request-reviews/)). 
+* Other contributors can review your proposed changes, add review comments, contribute to the pull request discussion, and even add commits to the pull request.
+* All pull requests should be reviewed and approved by at least 1 repository owner (excluding the PR owner). 
+* Conflicts available in a pull request should be resolved by its owner.
+* Once the reviews are completed and the **PR is approved by a reviewer**, it is ready to be merged to the **master** branch. Any contributor can complete the merge.
+
