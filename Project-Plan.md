@@ -19,23 +19,7 @@
   <td>Ongoing</td>
 </tr>
 <tr>
-  <td>2</td>
-  <td>Requirements Validation</td>
-  <td>8 hours</td>
-  <td>20.02.2018</td>
-  <td>1</td>
-  <td>Not started</td>
-</tr>
-<tr>
-  <td>3</td>
-  <td>Documentation of Requirements</td>
-  <td>16 hours</td>
-  <td>26.02.2018</td>
-  <td>1,2</td>
-  <td>Not started</td>
-</tr>
-<tr>
-  <td>4</td> 
+  <td>2</td> 
   <td>Explore Public APIs to be Used</td>
   <td>16 hours</td>
   <td>19.02.2018</td>
@@ -43,7 +27,7 @@
   <td>Ongoing</td>
 </tr>
 <tr>
-  <td>5</td>
+  <td>3</td>
   <td>Research W3C Web Annotation Model Standards</td>
   <td>8 hours</td>
   <td>19.02.2018</td>
@@ -51,11 +35,27 @@
   <td>Not started</td>
 </tr>
 <tr>
+  <td>4</td>
+  <td>Requirements Validation</td>
+  <td>8 hours</td>
+  <td>20.02.2018</td>
+  <td>1</td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Documentation of Requirements</td>
+  <td>16 hours</td>
+  <td>26.02.2018</td>
+  <td>4</td>
+  <td>Not started</td>
+</tr>
+<tr>
   <td>6</td>
   <td>Research Web Development Frameworks</td>
   <td>8 hours</td>
   <td>26.02.2018</td>
-  <td>4,5</td>
+  <td>2,3</td>
   <td>Not started</td>
 </tr>
 <tr>
