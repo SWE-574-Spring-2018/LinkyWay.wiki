@@ -20,6 +20,7 @@
     2. Creation & customization wiki home page for the project.
     3. Creation of a new wiki page to keep track of research tasks. 
     4. Research of a Wikidata project. Documentation of research results. 
+    5. Creation of new wiki pages for technical documentation and setup guide.
   * __Category:__ Management, Research, Documentation.
   * __Status:__ All tasks have been completed before their due dates. 
 
