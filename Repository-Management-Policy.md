@@ -1,4 +1,5 @@
-# Repository Management Policy
+Working with a team on a shared repository requires some ground rules considering the management of the repository. Following these set of rules will make it easy to work together and in harmony.
+
 ## Commit Messages
 Commit messages should consist of 3 parts, separated by underscore "_" and follow the conventions below:
 * First part should contain the corresponding task number. E.g _BE-101, MB-102, UI-103_.
