@@ -52,7 +52,10 @@
 >Hüseyin Kılıç
   * __Description:__ 
     1. Identification and documentation of repository management policies. A new wiki page should be created.
-    2. Creation of a draft for the high level project plan. Documenting it on a new wiki page. 
+    2. Customization of the repository settings according to the repository management policies.
+    3. Creation of a draft for the high level project plan. Documenting it on a new wiki page. 
+    4. Documentation of weekly lecture notes for the week-2.
+    5. Updating the issue management tags to group relevant ones using prefixes.
   * __Category:__ Management, Research, Documentation
   * __Status:__ All tasks have been completed before their due dates. However some of them took longer than expected.
 
