@@ -218,7 +218,7 @@
   <td>25</td>
   <td>Mobile Application Development</td>
   <td>32 hours</td>
-  <td>22.04.2017</td>
+  <td>22.04.2018</td>
   <td>24</td>
   <td>Not started</td>
 </tr>
