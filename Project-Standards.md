@@ -39,3 +39,18 @@
 
 ## Issue Management Policy 
 Issue management policy goes here.
+* Each development task (issue) will have a unique identifier value. For example, a backend implementation task can have id _BE-101_. T
+
+## Repository Management Policy
+### Commit Messages
+Commit messages should consist of 3 parts, separated by underscore "_" and follow the conventions below:
+* First part should contain the corresponding task number. E.g _BE-101, MB-102, UI-103_.
+* Second part should contain the short item description. E.g _Login Service Implementation_.
+* Third part should contain the actual work done in a few words (no more than 8). E.g _"login panel implementation has been completed"_. 
+
+Sample commit message: _BE-101_Login Service Implementation_login panel implementation has been completed_.
+
+### Working with branches
+* Each contributor will be working on the same repository. No additional fork is needed.
+* **Master** branch will be the only source for release and deployment. 
+* Before starting implementation of a new feature or a bug fix, first a new remote branch should be created from the **master** branch in the main repository. Branch names should be short yet self-explanatory, and should start by an appropriate prefix value like **feature** or **bugfix**. E.g _feature/login_service_implementation_, _bugfix/login_redirection_error_. 
