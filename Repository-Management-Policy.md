@@ -14,7 +14,7 @@ Sample commit message: _BE-101_Login Service Implementation_login panel implemen
 * Before starting implementation of a new feature or a bug fix, first a new remote branch should be created from the **master** branch in the main repository. Branch names should be short yet self-explanatory, and should start by an appropriate prefix value like **feature** or **bugfix**. E.g _feature/login_service_implementation_, _bugfix/login_redirection_error_. 
 
 ## Creating a pull request
-* Pull requests are used to notify repository owners about changes you've applied on your branch. 
+* Once you complete development of a certain task in your custom branch, it is time to push them to the upstream branch. Pull requests are used to notify repository owners about changes you've applied on your custom branch. 
 * **Master** branch is the upstream branch in which all code changes should be gathered. No direct push is allowed to the **master** branch. Only way to update master branch is by creating pull requests. 
 * By creating a pull request, you ask for permission to merge your changes in a custom branch to the **master** branch. 
 * Following the PR creation, PR owner can ask repository owners for PR review (see [pull request reviews](https://help.github.com/articles/about-pull-request-reviews/)). 
