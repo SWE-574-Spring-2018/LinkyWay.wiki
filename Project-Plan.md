@@ -67,7 +67,7 @@
   <td>Not started</td>
 </tr>
 <tr>
-  <td colspan=6 align="center"><b>Milestone - Research & Documentation of Requirements - 30.10.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - Research & Documentation of Requirements - 26.02.2018</b></td>
 </tr>
 <tr>
   <td>7</td>
@@ -94,7 +94,7 @@
   <td>Not started</td>
 </tr>
 <tr>
-  <td colspan=6 align="center"><b>Milestone - Design Specification & Approval - 30.10.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - Design Specification & Approval - 05.03.2018</b></td>
 </tr>
 <tr>
   <td>8</td>
@@ -153,7 +153,7 @@
   <td>Not started</td>
 </tr>
 <tr>
-  <td colspan=6 align="center"><b>Milestone - Backend Application Development - 20.11.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - Backend Application Development - 02.04.2018</b></td>
 </tr>
 <tr>
   <td>16</td>
@@ -188,7 +188,7 @@
   <td>Not started</td>
 </tr>
 <tr>
-  <td colspan=6 align="center"><b>Milestone - User Interface Development - 04.12.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - User Interface Development - 22.04.2018</b></td>
 </tr>
 <tr>
   <td>17</td>
@@ -223,7 +223,7 @@
   <td>Not started</td>
 </tr>
 <tr>
-  <td colspan=6 align="center"><b>Milestone - Mobile Application Development - 04.12.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - Mobile Application Development - 30.04.2018</b></td>
 </tr>
 <tr>
   <td>21</td>
@@ -250,7 +250,7 @@
   <td>Not started</td>
 </tr>
 <tr>
-  <td colspan=6 align="center"><b>Milestone - First Release - 11.12.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - First Release - 14.05.2018</b></td>
 </tr>
 </tbody>
 </table>
