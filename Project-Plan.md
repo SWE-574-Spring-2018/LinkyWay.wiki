@@ -21,23 +21,23 @@
 <tr>
   <td>2</td>
   <td>Requirements Validation</td>
-  <td>16 hours</td>
+  <td>8 hours</td>
   <td>20.02.2018</td>
-  <td></td>
+  <td>1</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>3</td>
   <td>Documentation of Requirements</td>
-  <td>8 hours</td>
+  <td>16 hours</td>
   <td>26.02.2018</td>
-  <td>1</td>
+  <td>1,2</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>4</td> 
   <td>Explore Public APIs to be Used</td>
-  <td>8 hours</td>
+  <td>16 hours</td>
   <td>19.02.2018</td>
   <td></td>
   <td>Ongoing</td>
@@ -45,7 +45,7 @@
 <tr>
   <td>5</td>
   <td>Research W3C Web Annotation Model Standards</td>
-  <td>4 hours</td>
+  <td>8 hours</td>
   <td>19.02.2018</td>
   <td></td>
   <td>Not started</td>
@@ -53,15 +53,15 @@
 <tr>
   <td>6</td>
   <td>Research Web Development Frameworks</td>
-  <td>4 hours</td>
+  <td>8 hours</td>
   <td>26.02.2018</td>
-  <td></td>
+  <td>4,5</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>7</td>
   <td>Research Continuous Integration & Deployment</td>
-  <td>4 hours</td>
+  <td>8 hours</td>
   <td>26.02.2018</td>
   <td></td>
   <td>Not started</td>
@@ -72,9 +72,9 @@
 <tr>
   <td>8</td>
   <td>Create Entity-Relationship Diagrams</td>
-  <td>8 hours</td>
+  <td>16 hours</td>
   <td>05.03.2018</td>
-  <td>2</td>
+  <td>3,6</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -82,15 +82,15 @@
   <td>Create UML Use Case Diagrams</td>
   <td>8 hours</td>
   <td>05.03.2018</td>
-  <td>2</td>
+  <td>3</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>10</td>
   <td>Create UML Sequence Diagrams</td>
-  <td>8 hours</td>
+  <td>16 hours</td>
   <td>05.03.2018</td>
-  <td>2</td>
+  <td>3,6</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -98,10 +98,10 @@
 </tr>
 <tr>
   <td>11</td>
-  <td>Environment Setup</td>
+  <td>Backend Application Environment Setup</td>
   <td>8 hours</td>
   <td>12.03.2018</td>
-  <td>4, 5</td>
+  <td>8</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
   <td>POC Study With APIs</td>
   <td>8 hours</td>
   <td>12.03.2018</td>
-  <td>8</td>
+  <td>4,11</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -117,15 +117,15 @@
   <td>Database Objects Creation</td>
   <td>8 hours</td>
   <td>19.03.2018</td>
-  <td>8</td>
+  <td>8,11</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>14</td>
   <td>Wikidata API Client Integration</td>
-  <td>8 hours</td>
+  <td>16 hours</td>
   <td>19.03.2018</td>
-  <td>10</td>
+  <td>4,12</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -133,15 +133,15 @@
   <td>Twitter API Client Integration</td>
   <td>8 hours</td>
   <td>19.03.2018</td>
-  <td>10</td>
+  <td>4,12</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>16</td>
   <td>Backend API Implementation</td>
-  <td>8 hours</td>
+  <td>40 hours</td>
   <td>02.04.2018</td>
-  <td>10</td>
+  <td>9,10,14,15</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -149,7 +149,7 @@
   <td>Backend Unit Tests Development</td>
   <td>8hours</td>
   <td>09.04.2018</td>
-  <td>11, 13, 14</td>
+  <td>16</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -168,23 +168,23 @@
   <td>Web UI Application Environment Setup</td>
   <td>8 hours</td>
   <td>09.04.2018</td>
-  <td>16</td>
+  <td>18</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>20</td>
   <td>Web UI Application & Backend API Integration</td>
-  <td>8 hours</td>
+  <td>16 hours</td>
   <td>16.04.2018</td>
-  <td>16</td>
+  <td>16,18</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>21</td>
   <td>Web UI Application Development</td>
-  <td>8 hours</td>
+  <td>24 hours</td>
   <td>22.04.2018</td>
-  <td>16</td>
+  <td>20</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -192,7 +192,7 @@
   <td>Web UI Application Unit Tests Development</td>
   <td>8hours</td>
   <td>30.04.2018</td>
-  <td>18, 19</td>
+  <td>21</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -203,7 +203,7 @@
   <td>Mobile Application Environment Setup</td>
   <td>8 hours</td>
   <td>09.04.2018</td>
-  <td>16</td>
+  <td></td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -211,15 +211,15 @@
   <td>Mobile Application & Backend API Integration</td>
   <td>16 hours</td>
   <td>16.04.2018</td>
-  <td>11, 17</td>
+  <td>16,23</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>25</td>
   <td>Mobile Application Development</td>
-  <td>16 hours</td>
+  <td>32 hours</td>
   <td>22.04.2017</td>
-  <td>11, 17</td>
+  <td>24</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -227,7 +227,7 @@
   <td>Mobile Application Unit Tests Development</td>
   <td>8hours</td>
   <td>30.04.2018</td>
-  <td>18, 19</td>
+  <td>25</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -238,7 +238,7 @@
   <td>E2E Tests</td>
   <td>8hours</td>
   <td>07.05.2018</td>
-  <td>15, 20</td>
+  <td>16, 20, 25</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -246,7 +246,7 @@
   <td>Bug fix</td>
   <td>8hours</td>
   <td>14.05.2018</td>
-  <td>15, 20</td>
+  <td>27</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -254,7 +254,7 @@
   <td>Release & Deployment</td>
   <td>8hours</td>
   <td>14.05.2018</td>
-  <td>21</td>
+  <td>28</td>
   <td>Not started</td>
 </tr>
 <tr>
