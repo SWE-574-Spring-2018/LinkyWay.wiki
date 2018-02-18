@@ -196,6 +196,9 @@
   <td>Not started</td>
 </tr>
 <tr>
+  <td colspan=6 align="center"><b>Milestone - Web UI Application Development - 30.04.2018</b></td>
+</tr>
+<tr>
   <td>23</td>
   <td>Mobile Application Environment Setup</td>
   <td>8 hours</td>
@@ -228,7 +231,7 @@
   <td>Not started</td>
 </tr>
 <tr>
-  <td colspan=6 align="center"><b>Milestone - Web UI Application & Mobile Application Development - 30.04.2018</b></td>
+  <td colspan=6 align="center"><b>Milestone - Mobile Application Development - 30.04.2018</b></td>
 </tr>
 <tr>
   <td>27</td>
