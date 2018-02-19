@@ -73,13 +73,6 @@ Location| Aptullah Kuran Library
 
 Task | Assignee | Deadline
 ------------ | ------------- | -------------
-. (Salih Demir, lint olacak)
- (Hüseyin)
- (Duran Serkan)
- (Nedim)
-Proje Planı (Hüseyin)
- (Nedim)
-Weekly report (Ahmetcan)
 Coding Standarts | Salih Demir | 19.2.2018 19:00
 Repository Standarts | Hüseyin Kılıç | 19.2.2018 19:00
 Read Me | Nedim Azgari | 19.2.2018 19:00
