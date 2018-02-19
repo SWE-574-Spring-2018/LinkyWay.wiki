@@ -6,8 +6,11 @@
 
 >Ahmet Can Ersöz
   * __Description:__ 
-    1. Creation of Wiki Pages for Weekly Meeting Notes and Weekly Status Report.
-    2. Research on Twitter API.
+    1. Determining a template for Weekly Meeting Notes and Weekly Status Report.
+    2. Creation of Wiki Pages for Weekly Meeting Notes and Weekly Status Report.
+    2. Adding information to Weekly Meeting Notes for week #1.
+    2. Adding information to Weekly Status Report for week #1.
+    3. Research on Twitter API.
   * __Category:__ Documentation, Research
   * __Status:__ All tasks have been completed before their due dates. 
 
