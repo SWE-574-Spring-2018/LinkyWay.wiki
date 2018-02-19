@@ -16,3 +16,4 @@
 * **3.4)** The system shall prevent creation of the edges between same nodes with same direction and same property.
 
 **4)** User shall be able to annotate nodes using Wikidata.
+* **4.1)** User shall not be able to annotate node usign more than one Wikidata source.
