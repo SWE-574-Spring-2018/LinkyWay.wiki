@@ -9,7 +9,7 @@ Each meeting during project should be documented according to a regular template
 
 The information related with the specific meetings can be found below.
 
-# Week 2
+# Week #1
 
 ### General Information
 
