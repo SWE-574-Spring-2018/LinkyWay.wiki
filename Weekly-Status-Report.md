@@ -3,4 +3,4 @@ This report is designed to be informative about the status of the project accord
 Week | Actual Status | Planned Status
 ------------ | ------------- | -------------
 1 | Project Plan is Not Ready | Project Plan is Not Ready
-2 | Project Plan is Not Ready | Project Plan is Not Ready
+2 | 3/29 | 3/29
