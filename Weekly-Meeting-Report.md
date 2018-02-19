@@ -73,14 +73,17 @@ Location| Aptullah Kuran Library
 
 Task | Assignee | Deadline
 ------------ | ------------- | -------------
-Organization & Repository Creation | Hüseyin Kılıç | 19.2.2018 19:00
-Github Project Page & Issue Creation & Tag Customization | Duran Serkan Kılıç | 19.2.2018 19:00
-Detailed Readme Preparation | Nedim Azgari | 19.2.2018 19:00
-Research on Twitter API & Wikidata API | All | 19.2.2018 19:00
-Wiki Home Page Creation | Hüseyin Kılıç | 19.2.2018 19:00
-Wiki Page for Time Tracking and Effort | Salih Demir | 19.2.2018 19:00
-Wiki Page for Project Technical Stack (Technologies to be Used e.g java8, android5, intellij idea) | Nedim Azgari | 19.2.2018 19:00
-Wiki Page for Guidelines and Policies (Conventions & Code Review & Pr Merge Policy etc) | Salih Demir | 19.2.2018 19:00
-Wiki Page for Issue Management Policy & Definition of Done | Duran Serkan Kılıç | 19.2.2018 19:00
-Wiki Page for Weekly Meeting Notes and Weekly Status Report | Ahmet Can Ersöz | 19.2.2018 19:00
-Wiki Page for Research Tasks | Hüseyin Kılıç | 19.2.2018 19:00
+. (Salih Demir, lint olacak)
+ (Hüseyin)
+ (Duran Serkan)
+ (Nedim)
+Proje Planı (Hüseyin)
+ (Nedim)
+Weekly report (Ahmetcan)
+Coding Standarts | Salih Demir | 19.2.2018 19:00
+Repository Standarts | Hüseyin Kılıç | 19.2.2018 19:00
+Read Me | Nedim Azgari | 19.2.2018 19:00
+Issue Management | Duran Serkan Kılıç | 19.2.2018 19:00
+Project Plan | Hüseyin Kılıç | 19.2.2018 19:00
+Requirements | Nedim Azgari, Ahmet Can Ersöz | 19.2.2018 19:00
+Weekly Meeting Report | Ahmet Can Ersöz | 19.2.2018 19:00
