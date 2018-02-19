@@ -18,4 +18,4 @@
 * Everyone should research about web annotation.
 * There must be seperate DBs for web application and annotations. (LD protocol)
 * Edges cannot be annotated via tweets. **(Requirement 5.1 has to be changed)**
-* Next week's task is to prepare user scenarios. 
+* Next week's tasks: 1) to prepare user scenarios. 2) Finalize project plan. 
