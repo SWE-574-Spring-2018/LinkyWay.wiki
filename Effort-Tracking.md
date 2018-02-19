@@ -8,9 +8,9 @@
   * __Description:__ 
     1. Determining a template for Weekly Meeting Notes and Weekly Status Report.
     2. Creation of Wiki Pages for Weekly Meeting Notes and Weekly Status Report.
-    2. Adding information to Weekly Meeting Notes for week #1.
-    2. Adding information to Weekly Status Report for week #1.
-    3. Research on Twitter API.
+    3. Adding information to Weekly Meeting Notes for week #1.
+    4. Adding information to Weekly Status Report for week #1.
+    5. Research on Twitter API.
   * __Category:__ Documentation, Research
   * __Status:__ All tasks have been completed before their due dates. 
 
@@ -47,9 +47,10 @@
 
 >Ahmet Can Ersöz
   * __Description:__ 
-    1. Creation of meeting notes for meeting #2.
-    2. Determining the requirements according to the scope of the project discussed. Creation of the Wiki page and adding the requirements to that page.
-    3. Research on W3 Web annotations.
+    1. Adding information to Weekly Meeting Notes for week #2.
+    2. Adding information to Weekly Status Report for week #2.
+    3. Determining the requirements according to the scope of the project discussed. Creation of the Wiki page and adding the requirements to that page.
+    4. Research on W3 Web annotations.
   * __Category:__ Documentation, Research, Requirements
   * __Status:__ All tasks have been completed before their due dates.
 
