@@ -43,9 +43,12 @@
 ## Week 2 (12.02.2018 - 18.02.2018)
 
 >Ahmetcan Ersöz
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Creation of meeting notes for meeting #2.
+    2. Determining the requirements according to the scope of the project discussed. Creation of the Wiki page and adding the requirements to that page.
+    3. Research on W3 Web annotations.
+  * __Category:__ Documentation, Research, Requirements
+  * __Status:__ All tasks have been completed.
 
 >Duran Serkan
   * __Description:__ ....
