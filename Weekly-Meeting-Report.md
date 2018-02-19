@@ -72,7 +72,7 @@ Location| Aptullah Kuran Library
 ### Determined Tasks
 
 Task | Assignee | Deadline
------------- | -------------
+------------ | ------------- | -------------
 Organization & Repository Creation | Hüseyin Kılıç | 19.2.2018 19:00
 Github Project Page & Issue Creation & Tag Customization | Duran Serkan Kılıç | 19.2.2018 19:00
 Detailed Readme Preparation | Nedim Azgari | 19.2.2018 19:00
