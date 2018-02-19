@@ -34,8 +34,8 @@ Location| Simit Sarayı Hisarüstü
 
 ### Determined Tasks
 
-Task | Assignee
------------- | -------------
+Task | Assignee | Deadline
+------------ | ------------- | -------------
 Organization & Repository Creation | Hüseyin Kılıç
 Github Project Page & Issue Creation & Tag Customization | Duran Serkan Kılıç
 Detailed Readme Preparation | Nedim Azgari
