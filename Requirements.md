@@ -17,3 +17,5 @@
 
 **4)** User shall be able to annotate nodes using Wikidata.
 * **4.1)** User shall not be able to annotate node usign more than one Wikidata source.
+
+**5)** User shall be able to annotate nodes and edges using tweets.
