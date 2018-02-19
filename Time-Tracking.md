@@ -6,7 +6,7 @@
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
-| Ahmetcan Ersöz | hours | hours | task opened, tasks closed.|
+| Ahmet Can Ersöz | 2 hours | 2 hours | 1 task opened, 1 task closed.|
 | Duran Serkan | hours | hours | task opened, tasks closed.|
 | Hüseyin Kılıç | 3 hours | 4 hours |4 task opened, 4 tasks closed.|
 | Nedim Azgari | hours | hours | task opened, tasks closed.|
@@ -23,7 +23,7 @@
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
-| Ahmetcan Ersöz | hours | hours | task opened, tasks closed. |
+| Ahmetcan Ersöz | 3 hours | 3,5 hours | 2 tasks opened, 2 tasks closed. |
 | Duran Serkan | hours | hours | task opened, tasks closed. |
 | Hüseyin Kılıç | 4 hours | 6 hours |2 task opened, 2 tasks closed. |
 | Nedim Azgari | hours | hours | task opened, tasks closed. |
