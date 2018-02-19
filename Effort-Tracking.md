@@ -4,10 +4,12 @@
 
 ## Week 1 (05.02.2018 - 11.02.2018)
 
->Ahmetcan Ersöz
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+>Ahmet Can Ersöz
+  * __Description:__ 
+    1. Creation of Wiki Pages for Weekly Meeting Notes and Weekly Status Report.
+    2. Research on Twitter API.
+  * __Category:__ Documentation, Research
+  * __Status:__ All tasks have been completed before their due dates. 
 
 >Duran Serkan
   * __Description:__ ....
