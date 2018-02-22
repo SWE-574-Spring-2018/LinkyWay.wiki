@@ -15,7 +15,7 @@ The information related with the specific meetings can be found below.
 
 Item | Information
 ------------ | -------------
-Date | 11.2.2018
+Date | 11.02.2018
 Time Interval | 12:30 - 14:30
 Location| Simit Sarayı Hisarüstü
 
@@ -54,7 +54,7 @@ Wiki Page for Research Tasks | Hüseyin Kılıç
 
 Item | Information
 ------------ | -------------
-Date | 17.2.2018
+Date | 17.02.2018
 Time Interval | 14:00 - 17:00
 Location| Aptullah Kuran Library
 
@@ -73,13 +73,13 @@ Location| Aptullah Kuran Library
 
 Task | Assignee | Deadline
 ------------ | ------------- | -------------
-Coding Standarts | Salih Demir | 19.2.2018 19:00
-Repository Standarts | Hüseyin Kılıç | 19.2.2018 19:00
-Read Me | Nedim Azgari | 19.2.2018 19:00
-Issue Management | Duran Serkan Kılıç | 19.2.2018 19:00
-Project Plan | Hüseyin Kılıç | 19.2.2018 19:00
-Requirements | Nedim Azgari, Ahmet Can Ersöz | 19.2.2018 19:00
-Weekly Meeting Report | Ahmet Can Ersöz | 19.2.2018 19:00
+Coding Standarts | Salih Demir | 19.02.2018 19:00
+Repository Standarts | Hüseyin Kılıç | 19.02.2018 19:00
+Read Me | Nedim Azgari | 19.02.2018 19:00
+Issue Management | Duran Serkan Kılıç | 19.02.2018 19:00
+Project Plan | Hüseyin Kılıç | 19.02.2018 19:00
+Requirements | Nedim Azgari, Ahmet Can Ersöz | 19.02.2018 19:00
+Weekly Meeting Report | Ahmet Can Ersöz | 19.02.2018 19:00
 
 # Week #3
 
@@ -87,7 +87,7 @@ Weekly Meeting Report | Ahmet Can Ersöz | 19.2.2018 19:00
 
 Item | Information
 ------------ | -------------
-Date | 20.2.2018
+Date | 20.02.2018
 Time Interval | 19:30 - 21:30
 Location| Simit Sarayı Hisarüstü
 
@@ -108,9 +108,9 @@ Location| Simit Sarayı Hisarüstü
 
 Task | Assignee | Deadline
 ------------ | ------------- | -------------
-User Scenarios(Getting Data From the System) | Salih Demir | 19.2.2018 19:00
-Detailed Project Plan | Hüseyin Kılıç | 19.2.2018 19:00
-W3 Web Annotations(Research and Documentation) | Nedim Azgari | 19.2.2018 19:00
-Research on SPARQL | Duran Serkan Kılıç | 19.2.2018 19:00
-User Scenarios(Adding Data to System) | Ahmet Can Ersöz | 19.2.2018 19:00
-Weekly Meeting Report | Ahmet Can Ersöz | 19.2.2018 19:00
+User Scenarios(Getting Data From the System) | Salih Demir | 26.02.2018 19:00
+Detailed Project Plan | Hüseyin Kılıç | 26.02.2018 19:00
+W3 Web Annotations(Research and Documentation) | Nedim Azgari | 26.02.2018 19:00
+Research on SPARQL | Duran Serkan Kılıç | 26.02.2018 19:00
+User Scenarios(Adding Data to System) | Ahmet Can Ersöz | 26.02.2018 19:00
+Weekly Meeting Report | Ahmet Can Ersöz | 26.02.2018 19:00
