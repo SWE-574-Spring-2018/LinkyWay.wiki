@@ -80,3 +80,37 @@ Issue Management | Duran Serkan Kılıç | 19.2.2018 19:00
 Project Plan | Hüseyin Kılıç | 19.2.2018 19:00
 Requirements | Nedim Azgari, Ahmet Can Ersöz | 19.2.2018 19:00
 Weekly Meeting Report | Ahmet Can Ersöz | 19.2.2018 19:00
+
+# Week #3
+
+### General Information
+
+Item | Information
+------------ | -------------
+Date | 20.2.2018
+Time Interval | 19:30 - 21:30
+Location| Simit Sarayı Hisarüstü
+
+### Meeting Objectives
+
+* Discussion on W3 Web Annotations
+* Discussing user scenarios
+* Determining tasks and assignees
+
+### Decisions
+
+* Discussed user scenarios should be documented well.
+* Documented user scenarios shoud be discussed with the customer.
+* User scenarios should be divided into two parts as adding data to system(adding annotation, node, edge) and getting data from the system(data visualization, different structures of the queries that the user would be able to make).
+* Further research should be conducted.
+
+### Determined Tasks
+
+Task | Assignee | Deadline
+------------ | ------------- | -------------
+User Scenarios(Getting Data From the System) | Salih Demir | 19.2.2018 19:00
+Detailed Project Plan | Hüseyin Kılıç | 19.2.2018 19:00
+W3 Web Annotations(Research and Documentation) | Nedim Azgari | 19.2.2018 19:00
+Research on SPARQL | Duran Serkan Kılıç | 19.2.2018 19:00
+User Scenarios(Adding Data to System) | Ahmet Can Ersöz | 19.2.2018 19:00
+Weekly Meeting Report | Ahmet Can Ersöz | 19.2.2018 19:00
