@@ -79,7 +79,7 @@ Read Me | Nedim Azgari | 19.02.2018 19:00
 Issue Management | Duran Serkan Kılıç | 19.02.2018 19:00
 Project Plan | Hüseyin Kılıç | 19.02.2018 19:00
 Requirements | Nedim Azgari, Ahmet Can Ersöz | 19.02.2018 19:00
-Weekly Meeting Report | Ahmet Can Ersöz | 19.02.2018 19:00
+Weekly Meeting&Status Report | Ahmet Can Ersöz | 19.02.2018 19:00
 
 # Week #3
 
@@ -113,4 +113,4 @@ Detailed Project Plan | Hüseyin Kılıç | 26.02.2018 19:00
 W3 Web Annotations(Research and Documentation) | Nedim Azgari | 26.02.2018 19:00
 Research on SPARQL | Duran Serkan Kılıç | 26.02.2018 19:00
 User Scenarios(Adding Data to System) | Ahmet Can Ersöz | 26.02.2018 19:00
-Weekly Meeting Report | Ahmet Can Ersöz | 26.02.2018 19:00
+Weekly Meeting&Status Report | Ahmet Can Ersöz | 26.02.2018 19:00
