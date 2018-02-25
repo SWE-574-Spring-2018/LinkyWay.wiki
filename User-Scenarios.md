@@ -2,7 +2,7 @@ This page contains user scenarios of the project.
 
 ## Login, Creating Nodes and Edges, Adding Annotations
 
-1. Ali logs in to system with his Twitter account.
+1. Ali logs into the system using his Twitter account.
 2. He searches for the node "Christopher Manning" but he could not find that node.
 3. He creates the node "Christopher Manning".
 4. He finds out that node "Natural Language Processing" exists in the system.
@@ -20,4 +20,15 @@ This page contains user scenarios of the project.
 16. He finds another tweet and annotates the node with some part of the image of that tweet.
 
 ## Getting Data From the System
-1. 
+1. The system provides an input field for node entry.
+1. The system verifies that there is no node existing on the node table in the system database with the specified name.
+2. The system saves the node to the node table with the specified name.
+3. The system lists the nodes present in the node table.
+4. The system provides 2 input fields for node selection.
+5. The system provides an input filed for direction selection for the selected nodes.
+6. The system creates a relationship on the relation table with the IDs of the specified two nodes and direction of the relation.
+7. The system provides an input field for tweet selection.
+8. The system provides an input field for text annotation if text is present within the tweet.
+9. The system provides an input field for image annotation if an image is present within the tweet.
+10. The system saves the annotation to annotation table.
+10. The system saves the relation between the annotation and the node using IDs of the node and the annotation.
