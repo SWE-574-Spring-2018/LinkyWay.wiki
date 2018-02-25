@@ -35,3 +35,20 @@
 ||[[images/img_timeline.png]]|
 | Estimated Duration | <img width="14%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="24%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+
+>### Week Three
+
+|  | Estimated Duration | Actual Duration | Status |
+|---|---|---|---|
+| Ahmet Can Ersöz | hours | hours | task opened, tasks closed. |
+| Duran Serkan | hours | hours | task opened, tasks closed. |
+| Hüseyin Kılıç | hours | hours | task opened, tasks closed. |
+| Nedim Azgari | hours | hours | task opened, tasks closed. |
+| Salih Demir |2 hours |2 hours |1 task opened, 1 tasks closed.|
+| **Overall** |**2 hours**|**2 hours**|**1 task opened, 1 task closed.**|
+
+||Overall Comparison In Hours|
+|---|---|
+||[[images/img_timeline.png]]|
+| Estimated Duration | <img width="4%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="4%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
