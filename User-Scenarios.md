@@ -1,0 +1,1 @@
+This page contains information related with the user scenarios. These scenarios can be found below.
