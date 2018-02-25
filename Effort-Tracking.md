@@ -85,7 +85,7 @@
   * __Category:__ Research, Documentation, Enhancement
   * __Status:__ The team is targeted to brainstorm the aim and features of the project and update GitHub repository according to the changing needs. I was assigned to document the project standards related to coding conventions. All required tasks assigned to me are done.
 
-## Week 2 (19.02.2018 - 25.02.2018)
+## Week 3 (19.02.2018 - 25.02.2018)
 
 >Ahmet Can Ersöz
   * __Description:__ ....
