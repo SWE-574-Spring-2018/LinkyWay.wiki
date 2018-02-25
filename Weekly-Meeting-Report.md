@@ -9,7 +9,7 @@ Each meeting during project should be documented according to a regular template
 
 The information related with the specific meetings can be found below.
 
-# Week #1
+# Week 1
 
 ### General Information
 
@@ -48,7 +48,7 @@ Wiki Page for Issue Management Policy & Definition of Done | Duran Serkan Kılı
 Wiki Page for Weekly Meeting Notes and Weekly Status Report | Ahmet Can Ersöz
 Wiki Page for Research Tasks | Hüseyin Kılıç
 
-# Week #2
+# Week 2
 
 ### General Information
 
@@ -81,7 +81,7 @@ Project Plan | Hüseyin Kılıç | 19.02.2018 19:00
 Requirements | Nedim Azgari, Ahmet Can Ersöz | 19.02.2018 19:00
 Weekly Meeting&Status Report | Ahmet Can Ersöz | 19.02.2018 19:00
 
-# Week #3
+# Week 3
 
 ### General Information
 
