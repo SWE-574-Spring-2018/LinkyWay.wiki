@@ -1,16 +1,14 @@
-## Research
+## Project Description
 
-[Wikidata API](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Wikidata-API)
+[Requirements](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Requirements)
 
-[Twitter API](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Twitter-API)
+[User Scenarios](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/User-Scenarios)
 
-## Weekly Reports
+## Standards and Policies
 
-[Weekly Lecture Notes](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Lecture-Notes)
+[Project Standards](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Project-Standards)
 
-[Weekly Meeting Report](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Meeting-Report)
-
-[Weekly Status Report](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Status-Report)
+[Repository Management Policy](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Repository-Management-Policy)
 
 ## Tracking
 
@@ -20,17 +18,19 @@
 
 [Project Plan](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Project-Plan)
 
-## Standards and Policies
+## Weekly Reports
 
-[Project Standards](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Project-Standards)
+[Weekly Lecture Notes](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Lecture-Notes)
 
-[Repository Management Policy](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Repository-Management-Policy)
+[Weekly Meeting Report](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Meeting-Report)
 
-## Project Description
+[Weekly Status Report](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Weekly-Status-Report)
 
-[Requirements](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Requirements)
+## Research
 
-[User Scenarios](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/User-Scenarios)
+[Wikidata API](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Wikidata-API)
+
+[Twitter API](https://github.com/SWE-574-Spring-2018/Spring2018-SWE574/wiki/Twitter-API)
 
 ## Other
 [Glossary](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Glossary)
