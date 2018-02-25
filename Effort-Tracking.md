@@ -77,7 +77,7 @@
 >Salih Demir
   * __Description:__
     1. Coding conventions are added for the target development platforms.
-    2. Time tracking page is updated with more visualized tracking table.
+    2. Time tracking page was updated with more visualized tracking table.
     3. Wiki pages are refactored with more precise side bar and home page.
     4. Custom sidebar is added to display weekly content and research.
     5. Wiki repository is cloned and images in the project repository moved to the wiki repository.
@@ -108,6 +108,10 @@
   * __Status:__ ....
 
 >Salih Demir
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Sidebar is customized with categorized wiki pages.
+    2. Status of the issues were updated in Issue Tracking Board.
+    3. Effort tracking and time tracking pages were updated.
+    4. User scenarios related with getting data from the system are created.
+  * __Category:__ Research, Documentation
+  * __Status:__ Some of the user scenarios were created, which is required to make the team proceed to the next steps such as development and implementation. 
