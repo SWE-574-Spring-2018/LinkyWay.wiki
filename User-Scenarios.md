@@ -26,9 +26,11 @@ This page contains user scenarios of the project.
 3. The system lists the nodes present in the node table.
 4. The system provides 2 input fields for node selection.
 5. The system provides an input filed for direction selection for the selected nodes.
-6. The system creates a relationship on the relation table with the IDs of the specified two nodes and direction of the relation.
+6. The system provides an input field to select a Wikidata property edge.
+7. The system provides an input filed to enter free text for the edge.
+6. The system creates an edge on the edge table using the IDs of the specified two nodes and direction of the relation.
 7. The system provides an input field for tweet selection.
 8. The system provides an input field for text annotation if text is present within the tweet.
 9. The system provides an input field for image annotation if an image is present within the tweet.
-10. The system saves the annotation to annotation table.
+10. The system saves the annotation to the annotation table.
 10. The system saves the relation between the annotation and the node using IDs of the node and the annotation.
