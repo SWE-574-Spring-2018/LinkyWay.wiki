@@ -19,3 +19,12 @@
 * There must be seperate DBs for web application and annotations. (LD protocol)
 * Edges cannot be annotated via tweets. **(Requirement 5.1 has to be changed)**
 * Next week's tasks: 1) to prepare user scenarios. 2) Finalize project plan. 
+
+## **Week 4**
+* Tweets don't have to be annotations.
+* Body : content; Target: tweets or nodes 
+* WikiData annotation is user's job. 
+* Properties will be searched from WikiData.
+* Mockup process should be started.
+* A text may be notated at simple HTML page. (Suzan Üsküdarlı sends practice material to Piazza)
+* Selector standards (both for image andf text) must be researched W3C standards.  
