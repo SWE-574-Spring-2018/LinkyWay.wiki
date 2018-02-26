@@ -4,3 +4,4 @@ Week | Actual Status | Planned Status | Completed Tasks
 ------------ | ------------- | ------------- | -------------
 1 | Project Plan is Not Ready | Project Plan is Not Ready | Project Plan is Not Ready
 2 | 3/29 | 3/29 | 1, 2, 3
+2 | 4/29 | 7/29 | 1, 2, 3, 4
