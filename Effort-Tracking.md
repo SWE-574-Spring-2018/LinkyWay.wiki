@@ -87,10 +87,12 @@
 
 ## Week 3 (19.02.2018 - 25.02.2018)
 
->Ahmet Can Ersöz
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+>Ahmet Can Ersöz 
+    1. Adding information to Weekly Meeting Notes for week #3.
+    2. Adding information to Weekly Status Report for week #3.
+    3. Determining the user scenarios(data addition) according to the scope of the project discussed on last meeting. Creation of the Wiki page and adding determined scenarios to that page.
+  * __Category:__ Documentation, Research, Requirements
+  * __Status:__ All tasks have been completed before their due dates.
 
 >Duran Serkan
   * __Description:__ ....
