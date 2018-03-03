@@ -45,7 +45,7 @@
 | Hüseyin Kılıç | 2 hours | 2 hours | 1 task opened, 1 tasks closed. |
 | Nedim Azgari | hours | hours | task opened, tasks closed. |
 | Salih Demir |2 hours |2 hours |1 task opened, 1 tasks closed.|
-| **Overall** |**4 hours**|**4 hours**|**4 task opened, 4 task closed.**|
+| **Overall** |**6 hours**|**6 hours**|**4 task opened, 4 task closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
