@@ -94,11 +94,43 @@
   <td>Not started</td>
 </tr>
 <tr>
+  <td></td>
+  <td>Create Wireframe for Node Creation Page</td>
+  <td>16 hours</td>
+  <td>05.03.2018</td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Create Wireframe Node Linking Page</td>
+  <td>16 hours</td>
+  <td>05.03.2018</td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Create Wireframe Query Page</td>
+  <td>16 hours</td>
+  <td>05.03.2018</td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
   <td colspan=6 align="center"><b>Milestone - Design Specification & Approval - 05.03.2018</b></td>
 </tr>
 <tr>
   <td>11</td>
   <td>Backend Application Environment Setup</td>
+  <td>8 hours</td>
+  <td>12.03.2018</td>
+  <td>8</td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Enable Travis CI Integration</td>
   <td>8 hours</td>
   <td>12.03.2018</td>
   <td>8</td>
@@ -114,15 +146,23 @@
 </tr>
 <tr>
   <td>13</td>
-  <td>Database Objects Creation</td>
+  <td>Create Application Database Schema & Objects</td>
   <td>8 hours</td>
   <td>19.03.2018</td>
   <td>8,11</td>
   <td>Not started</td>
 </tr>
 <tr>
+  <td></td>
+  <td>Create Annotation Database Schema & Objects</td>
+  <td>8 hours</td>
+  <td></td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
   <td>14</td>
-  <td>Wikidata API Client Integration</td>
+  <td>Implement Client Code for Wikidata API</td>
   <td>16 hours</td>
   <td>19.03.2018</td>
   <td>4,12</td>
@@ -130,18 +170,42 @@
 </tr>
 <tr>
   <td>15</td>
-  <td>Twitter API Client Integration</td>
+  <td>Implement Client Code for Twitter API</td>
   <td>8 hours</td>
   <td>19.03.2018</td>
   <td>4,12</td>
   <td>Not started</td>
 </tr>
 <tr>
-  <td>16</td>
-  <td>Backend API Implementation</td>
-  <td>40 hours</td>
-  <td>02.04.2018</td>
-  <td>9,10,14,15</td>
+  <td></td>
+  <td>Implement Node Creation Web Service</td>
+  <td>8 hours</td>
+  <td></td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Implement Link Creation Web Service</td>
+  <td>8 hours</td>
+  <td></td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Implement Annotation Creation Web Service</td>
+  <td>8 hours</td>
+  <td></td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Implement Query Web Service</td>
+  <td>16 hours</td>
+  <td></td>
+  <td></td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -180,11 +244,43 @@
   <td>Not started</td>
 </tr>
 <tr>
-  <td>21</td>
-  <td>Web UI Application Development</td>
-  <td>24 hours</td>
-  <td>22.04.2018</td>
-  <td>20</td>
+  <td></td>
+  <td>Create Twitter Login Page</td>
+  <td>8 hours</td>
+  <td></td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Create Node Creation Page</td>
+  <td>8 hours</td>
+  <td></td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Create Link Creation Page</td>
+  <td>8 hours</td>
+  <td></td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Create Annotation Creation Page</td>
+  <td>8 hours</td>
+  <td></td>
+  <td></td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td></td>
+  <td>Create Query Processing Page</td>
+  <td>16 hours</td>
+  <td></td>
+  <td></td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -197,41 +293,6 @@
 </tr>
 <tr>
   <td colspan=6 align="center"><b>Milestone - Web UI Application Development - 30.04.2018</b></td>
-</tr>
-<tr>
-  <td>23</td>
-  <td>Mobile Application Environment Setup</td>
-  <td>8 hours</td>
-  <td>09.04.2018</td>
-  <td></td>
-  <td>Not started</td>
-</tr>
-<tr>
-  <td>24</td>
-  <td>Mobile Application & Backend API Integration</td>
-  <td>16 hours</td>
-  <td>16.04.2018</td>
-  <td>16,23</td>
-  <td>Not started</td>
-</tr>
-<tr>
-  <td>25</td>
-  <td>Mobile Application Development</td>
-  <td>32 hours</td>
-  <td>22.04.2018</td>
-  <td>24</td>
-  <td>Not started</td>
-</tr>
-<tr>
-  <td>26</td>
-  <td>Mobile Application Unit Tests Development</td>
-  <td>8hours</td>
-  <td>30.04.2018</td>
-  <td>25</td>
-  <td>Not started</td>
-</tr>
-<tr>
-  <td colspan=6 align="center"><b>Milestone - Mobile Application Development - 30.04.2018</b></td>
 </tr>
 <tr>
   <td>27</td>
@@ -247,6 +308,14 @@
   <td>8hours</td>
   <td>14.05.2018</td>
   <td>27</td>
+  <td>Not started</td>
+</tr>
+<tr>
+  <td>29</td>
+  <td>Investigate Cloud Servers</td>
+  <td>8hours</td>
+  <td>14.05.2018</td>
+  <td>28</td>
   <td>Not started</td>
 </tr>
 <tr>
