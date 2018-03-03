@@ -130,7 +130,7 @@
 </tr>
 <tr>
   <td>15</td>
-  <td>Enable Travis CI Integration</td>
+  <td>Enable CI Integration</td>
   <td>8 hours</td>
   <td>12.03.2018</td>
   <td>14</td>
@@ -156,7 +156,7 @@
   <td>18</td>
   <td>Create Annotation Database Schema & Objects</td>
   <td>8 hours</td>
-  <td></td>
+  <td>19.03.2018</td>
   <td>3,8</td>
   <td>Not started</td>
 </tr>
@@ -180,7 +180,7 @@
   <td>21</td>
   <td>Implement Node Creation Web Service</td>
   <td>8 hours</td>
-  <td></td>
+  <td>26.03.2018</td>
   <td>19</td>
   <td>Not started</td>
 </tr>
@@ -188,7 +188,7 @@
   <td>22</td>
   <td>Implement Link Creation Web Service</td>
   <td>8 hours</td>
-  <td></td>
+  <td>26.03.2018</td>
   <td>19</td>
   <td>Not started</td>
 </tr>
@@ -196,7 +196,7 @@
   <td>23</td>
   <td>Implement Annotation Creation Web Service</td>
   <td>8 hours</td>
-  <td></td>
+  <td>26.03.2018</td>
   <td>19,20</td>
   <td>Not started</td>
 </tr>
@@ -204,7 +204,7 @@
   <td>24</td>
   <td>Implement Query Web Service</td>
   <td>16 hours</td>
-  <td></td>
+  <td>02.04.2018</td>
   <td>23</td>
   <td>Not started</td>
 </tr>
@@ -247,7 +247,7 @@
   <td>29</td>
   <td>Create Twitter Login Page</td>
   <td>8 hours</td>
-  <td></td>
+  <td>16.04.2018</td>
   <td>28</td>
   <td>Not started</td>
 </tr>
@@ -255,7 +255,7 @@
   <td>30</td>
   <td>Create Node Creation Page</td>
   <td>8 hours</td>
-  <td></td>
+  <td>23.04.2018</td>
   <td>21,28</td>
   <td>Not started</td>
 </tr>
@@ -263,7 +263,7 @@
   <td>31</td>
   <td>Create Link Creation Page</td>
   <td>8 hours</td>
-  <td></td>
+  <td>23.04.2018</td>
   <td>22,28</td>
   <td>Not started</td>
 </tr>
@@ -271,7 +271,7 @@
   <td>32</td>
   <td>Create Annotation Creation Page</td>
   <td>8 hours</td>
-  <td></td>
+  <td>23.04.2018</td>
   <td>23,28</td>
   <td>Not started</td>
 </tr>
@@ -279,7 +279,7 @@
   <td>33</td>
   <td>Create Query Processing Page</td>
   <td>16 hours</td>
-  <td></td>
+  <td>30.04.2018</td>
   <td>24,28</td>
   <td>Not started</td>
 </tr>
