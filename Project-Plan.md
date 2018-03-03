@@ -74,7 +74,7 @@
   <td>Create Entity-Relationship Diagrams</td>
   <td>16 hours</td>
   <td>05.03.2018</td>
-  <td>3,6</td>
+  <td>3,5</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -82,7 +82,7 @@
   <td>Create UML Use Case Diagrams</td>
   <td>8 hours</td>
   <td>05.03.2018</td>
-  <td>3</td>
+  <td>3,5</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -90,7 +90,7 @@
   <td>Create UML Sequence Diagrams</td>
   <td>16 hours</td>
   <td>05.03.2018</td>
-  <td>3,6</td>
+  <td>3,5</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -98,23 +98,23 @@
   <td>Create Wireframe for Node Creation Page</td>
   <td>16 hours</td>
   <td>05.03.2018</td>
-  <td></td>
+  <td>5</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>12</td>
-  <td>Create Wireframe Node Linking Page</td>
+  <td>Create Wireframe for Node Linking Page</td>
   <td>16 hours</td>
   <td>05.03.2018</td>
-  <td></td>
+  <td>5</td>
   <td>Not started</td>
 </tr>
 <tr>
   <td>13</td>
-  <td>Create Wireframe Query Page</td>
+  <td>Create Wireframe for Query Page</td>
   <td>16 hours</td>
   <td>05.03.2018</td>
-  <td></td>
+  <td>5</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -125,7 +125,7 @@
   <td>Backend Application Environment Setup</td>
   <td>8 hours</td>
   <td>12.03.2018</td>
-  <td>8</td>
+  <td>6</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -133,7 +133,7 @@
   <td>Enable Travis CI Integration</td>
   <td>8 hours</td>
   <td>12.03.2018</td>
-  <td>8</td>
+  <td>14</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -141,7 +141,7 @@
   <td>POC Study With APIs</td>
   <td>8 hours</td>
   <td>12.03.2018</td>
-  <td>4,11</td>
+  <td>2,6,14</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -149,7 +149,7 @@
   <td>Create Application Database Schema & Objects</td>
   <td>8 hours</td>
   <td>19.03.2018</td>
-  <td>8,11</td>
+  <td>8</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
   <td>Create Annotation Database Schema & Objects</td>
   <td>8 hours</td>
   <td></td>
-  <td></td>
+  <td>3,8</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
   <td>Implement Client Code for Wikidata API</td>
   <td>16 hours</td>
   <td>19.03.2018</td>
-  <td>4,12</td>
+  <td>14,16</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -173,7 +173,7 @@
   <td>Implement Client Code for Twitter API</td>
   <td>8 hours</td>
   <td>19.03.2018</td>
-  <td>4,12</td>
+  <td>14,16</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -181,7 +181,7 @@
   <td>Implement Node Creation Web Service</td>
   <td>8 hours</td>
   <td></td>
-  <td></td>
+  <td>19</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -189,7 +189,7 @@
   <td>Implement Link Creation Web Service</td>
   <td>8 hours</td>
   <td></td>
-  <td></td>
+  <td>19</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -197,7 +197,7 @@
   <td>Implement Annotation Creation Web Service</td>
   <td>8 hours</td>
   <td></td>
-  <td></td>
+  <td>19,20</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -205,7 +205,7 @@
   <td>Implement Query Web Service</td>
   <td>16 hours</td>
   <td></td>
-  <td></td>
+  <td>23</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -213,7 +213,7 @@
   <td>Backend Unit Tests Development</td>
   <td>8hours</td>
   <td>09.04.2018</td>
-  <td>16</td>
+  <td>21,22,23,24</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -232,7 +232,7 @@
   <td>Web UI Application Environment Setup</td>
   <td>8 hours</td>
   <td>09.04.2018</td>
-  <td>18</td>
+  <td>26</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -240,7 +240,7 @@
   <td>Web UI Application & Backend API Integration</td>
   <td>16 hours</td>
   <td>16.04.2018</td>
-  <td>16,18</td>
+  <td>25,27</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -248,7 +248,7 @@
   <td>Create Twitter Login Page</td>
   <td>8 hours</td>
   <td></td>
-  <td></td>
+  <td>28</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
   <td>Create Node Creation Page</td>
   <td>8 hours</td>
   <td></td>
-  <td></td>
+  <td>21,28</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -264,7 +264,7 @@
   <td>Create Link Creation Page</td>
   <td>8 hours</td>
   <td></td>
-  <td></td>
+  <td>22,28</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -272,7 +272,7 @@
   <td>Create Annotation Creation Page</td>
   <td>8 hours</td>
   <td></td>
-  <td></td>
+  <td>23,28</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -280,7 +280,7 @@
   <td>Create Query Processing Page</td>
   <td>16 hours</td>
   <td></td>
-  <td></td>
+  <td>24,28</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -288,7 +288,7 @@
   <td>Web UI Application Unit Tests Development</td>
   <td>8hours</td>
   <td>30.04.2018</td>
-  <td>21</td>
+  <td>30,31,32,33</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -299,7 +299,7 @@
   <td>E2E Tests</td>
   <td>8hours</td>
   <td>07.05.2018</td>
-  <td>16, 20, 25</td>
+  <td>25,34</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -307,7 +307,7 @@
   <td>Bug fix</td>
   <td>8hours</td>
   <td>14.05.2018</td>
-  <td>27</td>
+  <td>35</td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -315,7 +315,7 @@
   <td>Setup Cloud Hosting Environment</td>
   <td>8hours</td>
   <td>14.05.2018</td>
-  <td>28</td>
+  <td></td>
   <td>Not started</td>
 </tr>
 <tr>
@@ -323,7 +323,7 @@
   <td>Release & Deployment</td>
   <td>8hours</td>
   <td>14.05.2018</td>
-  <td>28</td>
+  <td>36,37</td>
   <td>Not started</td>
 </tr>
 <tr>
