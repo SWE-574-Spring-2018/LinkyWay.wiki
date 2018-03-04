@@ -97,7 +97,7 @@
   <td>11</td>
   <td>Create Wireframe for Node Creation Page</td>
   <td>16 hours</td>
-  <td>05.03.2018</td>
+  <td>12.03.2018</td>
   <td>5</td>
   <td>Not started</td>
 </tr>
@@ -105,7 +105,7 @@
   <td>12</td>
   <td>Create Wireframe for Node Linking Page</td>
   <td>16 hours</td>
-  <td>05.03.2018</td>
+  <td>12.03.2018</td>
   <td>5</td>
   <td>Not started</td>
 </tr>
@@ -113,12 +113,12 @@
   <td>13</td>
   <td>Create Wireframe for Query Page</td>
   <td>16 hours</td>
-  <td>05.03.2018</td>
+  <td>12.03.2018</td>
   <td>5</td>
   <td>Not started</td>
 </tr>
 <tr>
-  <td colspan=6 align="center"><b>Milestone - Design Specification & Approval - 05.03.2018</b></td>
+  <td colspan=6 align="center"><b>Milestone - Design Specification & Approval - 12.03.2018</b></td>
 </tr>
 <tr>
   <td>14</td>
