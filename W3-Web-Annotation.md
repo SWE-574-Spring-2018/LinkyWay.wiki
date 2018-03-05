@@ -43,8 +43,8 @@ The user annotates the LinkyWay node "Donald Trump" with a tweet. However, s/he 
       "type": "TextPositionSelector",
       "start": 412,
       "end": 795
-    },
-  }
+    }
+  },
   "target": "http://example.org/review1"
 }
 ```
