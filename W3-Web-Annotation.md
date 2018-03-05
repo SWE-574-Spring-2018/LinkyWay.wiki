@@ -70,4 +70,4 @@ The user annotates the LinkyWay node "Donald Trump" with an image of a tweet. Ho
 }
 ```
 
-The details of this use case should be discussed further. In the first place, the URL of body above only include the tweet but the URL should include image. Another problematic part is that whether the selector is true or not. Which selector(XPath Selector or another) should be used?
+The details of this use case should be discussed further. In the first place, the URL of body above only include the tweet but the URL should include image. Another problematic part is whether the selector is true or not. Which selector(XPath Selector or another) should be used?
