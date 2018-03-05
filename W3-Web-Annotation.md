@@ -38,13 +38,13 @@ The user annotates the LinkyWay node "Donald Trump" with a tweet. However, s/he 
   "id": "http://linkyway.com/anno3",
   "type": "Annotation",
   "body": {
-    "source": "http://example.org/ebook1",
+    "source": "https://twitter.com/realDonaldTrump/status/970451373681790978",
     "selector": {
       "type": "TextPositionSelector",
-      "start": 412,
-      "end": 795
+      "start": 12,
+      "end": 38
     }
   },
-  "target": "http://example.org/review1"
+  "target": "http://linkyway.com/nodes/DonaldTrump"
 }
 ```
