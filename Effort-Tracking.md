@@ -139,9 +139,14 @@
   * __Status:__ ....
 
 >Nedim Azgari
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. A new spring boot backend application has been created with necessary configurations and dependencies.
+    2. Travis CI has been integrated to the project. Repository settings have been updated to enable continuous integration and testing.
+    3. Milestones have been created on GitHub according to the project plan.
+    4. The first API endpoint is created to enable searching relation types by language and search keyword. Integration with Wikidata API is completed, client side for Wikidata property search is implemented.
+    5. The second API endpoint is created for Node creation, Nodes are now persisted to a relational database.
+  * __Category:__ Backend, Continuous Integration, Management 
+  * __Status:__ All assigned items completed on time. Backend application was created by using PostgreSQL as the main datasource but this will be changed later to use a graph database like Neo4j.
 
 >Salih Demir
   * __Description:__ ....
