@@ -114,3 +114,37 @@ W3 Web Annotations(Research and Documentation) | Nedim Azgari | 26.02.2018 19:00
 Research on SPARQL | Duran Serkan Kılıç | 26.02.2018 19:00
 User Scenarios(Adding Data to System) | Ahmet Can Ersöz | 26.02.2018 19:00
 Weekly Meeting&Status Report | Ahmet Can Ersöz | 26.02.2018 19:00
+
+# Week 4
+
+### General Information
+
+Item | Information
+------------ | -------------
+Date | 03.03.2018
+Time Interval | 14:30 - 17:30
+Location| Poğaçacı Hisarüstü
+
+### Meeting Objectives
+
+* Discussion on prototype
+* Discussing user scenarios
+* Determining tasks and assignees
+
+### Decisions
+
+* The backend implementation should be started.
+* A wireframe to be more informative about the UI design should be created.
+* A prototype of HTML to be more informative about annotations should be created.
+* Resulting JSONs of different use cases should be created.
+
+### Determined Tasks
+
+Task | Assignee | Deadline
+------------ | ------------- | -------------
+Interface of Annotation Creation | Salih Demir | 26.02.2018 19:00
+Back End Environment Stup | Hüseyin Kılıç | 26.02.2018 19:00
+Interface of Annotation Creation | Nedim Azgari | 26.02.2018 19:00
+UI Wireframe | Duran Serkan Kılıç | 26.02.2018 19:00
+Resulting Use Case JSONs | Ahmet Can Ersöz | 26.02.2018 19:00
+Weekly Meeting&Status Report | Ahmet Can Ersöz | 26.02.2018 19:00
