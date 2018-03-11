@@ -124,9 +124,12 @@
 ## Week 4 (26.02.2018 - 04.03.2018)
 
 >Ahmet Can Ersöz
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Adding information to Weekly Meeting Notes for week #4.
+    2. Adding information to Weekly Status Report for week #4.
+    3. abc.
+  * __Category:__ Documentation, Research, Requirements
+  * __Status:__ All tasks have been completed before their due dates.
 
 >Duran Serkan
   * __Description:__ ....
@@ -156,9 +159,12 @@
 ## Week 5 (05.03.2018 - 11.03.2018)
 
 >Ahmet Can Ersöz
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Adding information to Weekly Meeting Notes for week #5.
+    2. Adding information to Weekly Status Report for week #5.
+    3. abc.
+  * __Category:__ Documentation, Research, Requirements
+  * __Status:__ All tasks have been completed before their due dates(annotation db failed).
 
 >Duran Serkan
   * __Description:__ ....
