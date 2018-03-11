@@ -180,6 +180,6 @@ Web UI | Salih Demir | 11.03.2018 19:00
 Twitter API Integration | Hüseyin Kılıç | 11.03.2018 19:00
 Neo4j Integration | Hüseyin Kılıç | 11.03.2018 19:00
 User Scenarios | Nedim Azgari | 11.03.2018 19:00
- | Duran Serkan Kılıç | 11.03.2018 19:00
+* | Duran Serkan Kılıç | 11.03.2018 19:00
 Research and Implementation of Annotation Database | Ahmet Can Ersöz | 11.03.2018 19:00
 Weekly Meeting&Status Report | Ahmet Can Ersöz | 11.03.2018 19:00
