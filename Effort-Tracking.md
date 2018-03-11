@@ -174,9 +174,14 @@
   * __Status:__ ....
 
 >Hüseyin Kılıç
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Research on Neo4j graph database and Cypher query language.
+    2. Integration of backend application with Neo4j database.
+    3. Implementation of node creation web service.
+    4. Implementation of relationship creation web service.
+    5. Integration of backend application with Twitter API.
+  * __Category:__ Research, Backend
+  * __Status:__ Integration with Neo4j is completed. First versions of node creation and relationship creation web services have been implemented and a pull request have been created for review. Twitter API integration has not been completed yet.
 
 >Nedim Azgari
   * __Description:__ ....
