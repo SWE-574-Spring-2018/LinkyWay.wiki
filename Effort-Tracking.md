@@ -127,8 +127,9 @@
   * __Description:__ 
     1. Adding information to Weekly Meeting Notes for week #4.
     2. Adding information to Weekly Status Report for week #4.
-    3. abc.
-  * __Category:__ Documentation, Research, Requirements
+    3. Conducting research on W3 Web Annotations.
+    4. Determining resulting annotation JSONs of different use cases, creating Wiki page and adding annotation JSONs to that page.
+  * __Category:__ Documentation, Research
   * __Status:__ All tasks have been completed before their due dates.
 
 >Duran Serkan
