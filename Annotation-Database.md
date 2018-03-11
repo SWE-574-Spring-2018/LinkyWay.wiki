@@ -1,0 +1,1 @@
+At the beginning of the project, it is decided that two different databases would be used for the project. The one of them would be used to store Nodes and Relations, and the other to store the annotations.
