@@ -143,8 +143,43 @@ Location| Poğaçacı Hisarüstü
 Task | Assignee | Deadline
 ------------ | ------------- | -------------
 Interface of Annotation Creation | Salih Demir | 04.03.2018 19:00
-Back End Environment Stup | Hüseyin Kılıç | 04.03.2018 19:00
+Back End Environment Setup | Hüseyin Kılıç | 04.03.2018 19:00
 Interface of Annotation Creation | Nedim Azgari | 04.03.2018 19:00
 UI Wireframe | Duran Serkan Kılıç | 04.03.2018 19:00
 Resulting Use Case JSONs | Ahmet Can Ersöz | 04.03.2018 19:00
 Weekly Meeting&Status Report | Ahmet Can Ersöz | 04.03.2018 19:00
+
+# Week 5
+
+### General Information
+
+Item | Information
+------------ | -------------
+Date | 10.03.2018
+Time Interval | 14:30 - 17:30
+Location| Poğaçacı Hisarüstü
+
+### Meeting Objectives
+
+* Discussion on implementation
+* Determining tasks and assignees
+
+### Decisions
+
+* The determined 3 user scenarios should be implemented in the first place.
+* User interface should be developed with its basic features.
+* Twitter API should be integrated to project.
+* Application database(PostgreSQL) should be replaced with Neo4j.
+* A research about annotation database should be conducted and the integration of the project with annotation database should be implemented.
+
+### Determined Tasks
+
+Task | Assignee | Deadline
+------------ | ------------- | -------------
+Web UI | Salih Demir | 11.03.2018 19:00
+Twitter API Integration | Hüseyin Kılıç | 11.03.2018 19:00
+Neo4j Integration | Hüseyin Kılıç | 11.03.2018 19:00
+ | Nedim Azgari | 11.03.2018 19:00
+ | Duran Serkan Kılıç | 11.03.2018 19:00
+Research and Implementation of Annotation Database | Ahmet Can Ersöz | 11.03.2018 19:00
+Weekly Meeting&Status Report | Ahmet Can Ersöz | 11.03.2018 19:00
