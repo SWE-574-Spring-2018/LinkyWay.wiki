@@ -163,9 +163,9 @@
   * __Description:__ 
     1. Adding information to Weekly Meeting Notes for week #5.
     2. Adding information to Weekly Status Report for week #5.
-    3. abc.
-  * __Category:__ Documentation, Research, Requirements
-  * __Status:__ All tasks have been completed before their due dates(annotation db failed).
+    3. Conducting research on annotation database.
+  * __Category:__ Research, Back End
+  * __Status:__ All tasks have been completed before their due dates except the integration of the annotation database. The reason for this is that the DB should be discussed on class before the implementation.
 
 >Duran Serkan
   * __Description:__ ....
