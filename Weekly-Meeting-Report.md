@@ -142,9 +142,9 @@ Location| Poğaçacı Hisarüstü
 
 Task | Assignee | Deadline
 ------------ | ------------- | -------------
-Interface of Annotation Creation | Salih Demir | 26.02.2018 19:00
-Back End Environment Stup | Hüseyin Kılıç | 26.02.2018 19:00
-Interface of Annotation Creation | Nedim Azgari | 26.02.2018 19:00
-UI Wireframe | Duran Serkan Kılıç | 26.02.2018 19:00
-Resulting Use Case JSONs | Ahmet Can Ersöz | 26.02.2018 19:00
-Weekly Meeting&Status Report | Ahmet Can Ersöz | 26.02.2018 19:00
+Interface of Annotation Creation | Salih Demir | 04.03.2018 19:00
+Back End Environment Stup | Hüseyin Kılıç | 04.03.2018 19:00
+Interface of Annotation Creation | Nedim Azgari | 04.03.2018 19:00
+UI Wireframe | Duran Serkan Kılıç | 04.03.2018 19:00
+Resulting Use Case JSONs | Ahmet Can Ersöz | 04.03.2018 19:00
+Weekly Meeting&Status Report | Ahmet Can Ersöz | 04.03.2018 19:00
