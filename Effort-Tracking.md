@@ -149,16 +149,19 @@
   * __Category:__ Backend, Continuous Integration, Management 
   * __Status:__ All assigned items completed on time. Backend application was created by using PostgreSQL as the main datasource but this will be changed later to use a graph database like Neo4j.
 
-
 >Nedim Azgari
   * __Description:__ ....
   * __Category:__ ....
   * __Status:__ .... 
     
 >Salih Demir
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__
+    1. A research is done about how to demonstrate the selection of HTML tags that consists of images and text.
+    2. A demo HTML page, demonstrating the selection of HTML tags using mouse movements and events, is developed.
+    3. A JavaScript library (annotorious) is tested to find a valid library for text annotations.
+    4. A JavaScript library (annotatorjs) is tested to find a valid library for image annotations.
+  * __Category:__ Research, Documentation, Development
+  * __Status:__ Front-end needs for the project became more clear after the research, which made easier to target the define the tools and APIs that will be used during the project implementation.
 
 ## Week 5 (05.03.2018 - 11.03.2018)
 
@@ -192,8 +195,11 @@
 
 >Salih Demir
   * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+    1. A research is done about how the diversity of the browsers affects the development of the project. It is concluded that the web template must be demonstrated using Microsoft Edge since it is the only browser allowing the display local HTML files.
+    2. Google Maps API key is obtained for the project and the API used for the map in the Contact page.
+    3. A web page using Bootstrap and JQuery is developed, including the main pages that are targeted to be implemented for the project such as Contact, About, Home, Node Management, Annotation Management pages.
+  * __Category:__ Research, Development
+  * __Status:__  A web page is developed to demonstrate template design for the project which make it easier to analyze the user experience for the project.
 
 ## Week 6 (12.03.2018 - 18.03.2018)
 
@@ -218,6 +224,9 @@
   * __Status:__ ....
 
 >Salih Demir
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__
+    1. The needs of a Client-Side API for annotations must be researched to define the strategy to annotate the HTML content.
+  * __Category:__ Research, Development
+  * __Status:__ 
+    1. It is concluded the client-side of annotation must be done using multiple JavaScript libraries for each type of content (text, image), which is a crucial information to decide the development tasks for the project.
+    2. Time tracking and effort tracking pages are updated and all issues assigned to me are closed.
