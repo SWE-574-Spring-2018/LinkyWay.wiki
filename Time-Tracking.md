@@ -95,7 +95,7 @@
 | Duran Serkan | hours | hours | tasks opened, tasks closed. |
 | Hüseyin Kılıç | hours | hours | tasks opened, tasks closed. |
 | Nedim Azgari | hours | hours | tasks opened, tasks closed. |
-| Salih Demir | 4 hours | 5 hours | 2 task opened, 2 task closed. |
+| Salih Demir | 4 hours | 5 hours | 2 tasks opened, 2 tasks closed. |
 | **Overall** |**4 hours**|**5 hours**|**2 task opened, 2 tasks closed.**|
 
 ||Overall Comparison In Hours|
