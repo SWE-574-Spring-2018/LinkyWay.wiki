@@ -16,8 +16,8 @@
 ||Overall Comparison In Hours|
 |---|---|
 ||[[images/img_timeline.png]]|
-| Estimated Duration | <img width="12%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
-| Actual Duration | <img width="14%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+| Estimated Duration | <img width="16%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="18%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
 >### Week 2
 
@@ -33,8 +33,8 @@
 ||Overall Comparison In Hours|
 |---|---|
 ||[[images/img_timeline.png]]|
-| Estimated Duration | <img width="14%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
-| Actual Duration | <img width="24%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+| Estimated Duration | <img width="20%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="31%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
 >### Week 3
 
@@ -50,8 +50,8 @@
 ||Overall Comparison In Hours|
 |---|---|
 ||[[images/img_timeline.png]]|
-| Estimated Duration | <img width="6%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
-| Actual Duration | <img width="6%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+| Estimated Duration | <img width="12%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="12%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
 >### Week 4
 
@@ -67,8 +67,8 @@
 ||Overall Comparison In Hours|
 |---|---|
 ||[[images/img_timeline.png]]|
-| Estimated Duration | <img width="12%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
-| Actual Duration | <img width="14%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+| Estimated Duration | <img width="34%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="34%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
 >### Week 5
 
@@ -86,3 +86,20 @@
 ||[[images/img_timeline.png]]|
 | Estimated Duration | <img width="38%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="39%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+
+>### Week 6
+
+|  | Estimated Duration | Actual Duration | Status |
+|---|---|---|---|
+| Ahmet Can Ersöz | hours | hours | tasks opened, tasks closed. |
+| Duran Serkan | hours | hours | tasks opened, tasks closed. |
+| Hüseyin Kılıç | hours | hours | tasks opened, tasks closed. |
+| Nedim Azgari | hours | hours | tasks opened, tasks closed. |
+| Salih Demir | 4 hours | 5 hours | 1 task opened, 1 task closed. |
+| **Overall** |**4 hours**|**5 hours**|**1 task opened, 1 task closed.**|
+
+||Overall Comparison In Hours|
+|---|---|
+||[[images/img_timeline.png]]|
+| Estimated Duration | <img width="8%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="8%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
