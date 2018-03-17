@@ -70,9 +70,11 @@
   * __Status:__ All tasks have been completed before their due dates. However some of them took longer than expected.
 
 >Nedim Azgari
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Adding information to Weekly ClassNotes for week #2.
+    2. Determining the first version of functioal requirements and crating a wiki page for requirements.
+  * __Category:__ Management, Research, Documentation
+  * __Status:__ All tasks have been completed before their due dates.
 
 >Salih Demir
   * __Description:__
