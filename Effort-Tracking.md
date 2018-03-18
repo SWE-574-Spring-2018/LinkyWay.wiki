@@ -219,9 +219,11 @@
   * __Status:__ ....
 
 >Nedim Azgari
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Research on Neo4j graph database 
+    2. Use case scenario is created
+  * __Category:__ Research, Documentation
+  * __Status:__ User scenario task is done with a week delay.
 
 >Salih Demir
   * __Description:__
