@@ -20,7 +20,6 @@
     2. Creation of issues
     3. Assigning issues
     4. Creating Kanban Board
-2. Creation of issues
   * __Category:__ Management
   * __Status:__ All tasks have been completed before their due dates. 
 
