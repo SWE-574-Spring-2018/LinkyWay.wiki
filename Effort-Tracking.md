@@ -15,9 +15,14 @@
   * __Status:__ All tasks have been completed before their due dates. 
 
 >Duran Serkan
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Creation of labels
+    2. Creation of issues
+    3. Assigning issues
+    4. Creating Kanban Board
+2. Creation of issues
+  * __Category:__ Management
+  * __Status:__ All tasks have been completed before their due dates. 
 
 >Hüseyin Kılıç
   * __Description:__ 
@@ -39,7 +44,7 @@
     1. Project Standards page is created and titles for coding standards and issue tracking standards are added.
     2. 'Time Tracking' page is created to track duration spent on working on the project for both personal and team effort.
     3. 'Effort Tracking' page is created to track personal effort.
-    4. The markdown language is analyzed to create better customized pages.
+    4. The Markdown language is analyzed to create better-customized pages.
   * __Category:__ Research, Documentation
   * __Status:__ The team is targeted to initialize GitHub repository and I was assigned to create pages for time and effort tracking. All required tasks assigned to me are done.
 
@@ -55,30 +60,30 @@
   * __Status:__ All tasks have been completed before their due dates.
 
 >Duran Serkan
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ Research on Web Annotation Data Model
+  * __Category:__ Research
+  * __Status:__ All tasks have been completed before their due dates.
 
 >Hüseyin Kılıç
   * __Description:__ 
     1. Identification and documentation of repository management policies. A new wiki page should be created.
     2. Customization of the repository settings according to the repository management policies.
-    3. Creation of a draft for the high level project plan. Documenting it on a new wiki page. 
+    3. Creation of a draft of the high-level project plan. Documenting it on a new wiki page. 
     4. Documentation of weekly lecture notes for the week-2.
     5. Updating the issue management tags to group relevant ones using prefixes.
   * __Category:__ Management, Research, Documentation
-  * __Status:__ All tasks have been completed before their due dates. However some of them took longer than expected.
+  * __Status:__ All tasks have been completed before their due dates. However, some of them took longer than expected.
 
 >Nedim Azgari
   * __Description:__ 
     1. Adding information to Weekly ClassNotes for week #2.
-    2. Determining the first version of functioal requirements and crating a wiki page for requirements.
+    2. Determining the first version of functional requirements and creating a wiki page for requirements.
   * __Category:__ Management, Research, Documentation
   * __Status:__ All tasks have been completed before their due dates.
 
 >Salih Demir
   * __Description:__
-    1. Coding conventions are added for the target development platforms.
+    1. Coding conventions are added to the target development platforms.
     2. Time tracking page was updated with more visualized tracking table.
     3. Wiki pages are refactored with more precise side bar and home page.
     4. Custom sidebar is added to display weekly content and research.
@@ -98,9 +103,14 @@
   * __Status:__ All tasks have been completed before their due dates.
 
 >Duran Serkan
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ Research on Web Annotation Data Model
+  * __Category:__ Research
+  * __Status:__ All tasks have been completed before their due dates.
+
+>Duran Serkan
+  * __Description:__ Research on Research on Web Annotation Protocol 
+  * __Category:__ Research
+  * __Status:__ All tasks have been completed before their due dates.
 
 >Hüseyin Kılıç
   * __Description:__ 
@@ -135,9 +145,14 @@
   * __Status:__ All tasks have been completed before their due dates.
 
 >Duran Serkan
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ Research on Web Annotation Data Model
+  * __Category:__ Research
+  * __Status:__ All tasks have been completed before their due dates.
+
+>Duran Serkan
+  * __Description:__ Research on Research on Web Annotation Protocol 
+  * __Category:__ Research
+  * __Status:__ All tasks have been completed before their due dates
 
 >Hüseyin Kılıç
   * __Description:__ 
@@ -174,9 +189,14 @@
   * __Status:__ All tasks have been completed before their due dates except the integration of the annotation database. The reason for this is that the DB should be discussed on class before the implementation.
 
 >Duran Serkan
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ Research on Research on Web Annotation Protocol 
+  * __Category:__ Research
+  * __Status:__ All tasks have been completed before their due dates
+
+>Duran Serkan
+  * __Description:__ Research on Annotation Server and Containers 
+  * __Category:__ Research
+  * __Status:__ All tasks have been completed before their due dates
 
 >Hüseyin Kılıç
   * __Description:__ 
