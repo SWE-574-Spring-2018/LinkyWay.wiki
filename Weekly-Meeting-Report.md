@@ -196,23 +196,23 @@ Location| Poğaçacı Hisarüstü
 
 ### Meeting Objectives
 
-* abc
+* Discussion on implementation
+* Determining tasks and assignees
 
 ### Decisions
 
-* Tasd
+* Whether an annotation server should be found and used or MongoDB should be integrated to project and annotations should be saved on this database using anno4j should be determined.
 
 ### Determined Tasks
 
 Task | Assignee | Deadline
 ------------ | ------------- | -------------
-? | Salih Demir | 18.03.2018 19:00
-? | Hüseyin Kılıç | 18.03.2018 19:00
-? | Hüseyin Kılıç | 18.03.2018 19:00
-? | Nedim Azgari | 18.03.2018 19:00
-? | Duran Serkan Kılıç | 18.03.2018 19:00
-? | Ahmet Can Ersöz | 18.03.2018 19:00
-? | Ahmet Can Ersöz | 18.03.2018 19:00
+Web UI | Salih Demir | 18.03.2018 19:00
+Twitter API | Hüseyin Kılıç | 18.03.2018 19:00
+User Scenarios | Nedim Azgari | 18.03.2018 19:00
+Annotation Server | Duran Serkan Kılıç | 18.03.2018 19:00
+MongoDB | Ahmet Can Ersöz | 18.03.2018 19:00
+Weekly Meeting&Status Report | Ahmet Can Ersöz | 18.03.2018 19:00
 
 # Week 7
 
@@ -226,19 +226,22 @@ Location| Miligram Hisarüstü
 
 ### Meeting Objectives
 
-* abc
+* Discussion on implementation
+* Determining tasks and assignees
+* Discussion on architecture
 
 ### Decisions
 
-* Tasd
+* The architecture is designed.
+* It is decided that RDF4J should be used for annotation.
 
 ### Determined Tasks
 
 Task | Assignee | Deadline
 ------------ | ------------- | -------------
-? | Salih Demir | 25.03.2018 19:00
-? | Hüseyin Kılıç | 25.03.2018 19:00
+Web UI | Salih Demir | 25.03.2018 19:00
+Twitter Login | Hüseyin Kılıç | 25.03.2018 19:00
 ? | Nedim Azgari | 25.03.2018 19:00
-? | Duran Serkan Kılıç | 25.03.2018 19:00
-? | Ahmet Can Ersöz | 25.03.2018 19:00
-? | Ahmet Can Ersöz | 25.03.2018 19:00
+Annotation Server | Duran Serkan Kılıç | 25.03.2018 19:00
+Twitter API | Ahmet Can Ersöz | 25.03.2018 19:00
+Weekly Meeting&Status Report | Ahmet Can Ersöz | 25.03.2018 19:00
