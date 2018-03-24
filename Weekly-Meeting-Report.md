@@ -183,3 +183,62 @@ User Scenarios | Nedim Azgari | 11.03.2018 19:00
 ? | Duran Serkan Kılıç | 11.03.2018 19:00
 Research and Implementation of Annotation Database | Ahmet Can Ersöz | 11.03.2018 19:00
 Weekly Meeting&Status Report | Ahmet Can Ersöz | 11.03.2018 19:00
+
+# Week 6
+
+### General Information
+
+Item | Information
+------------ | -------------
+Date | 17.03.2018
+Time Interval | 14:30 - 17:30
+Location| Poğaçacı Hisarüstü
+
+### Meeting Objectives
+
+* abc
+
+### Decisions
+
+* Tasd
+
+### Determined Tasks
+
+Task | Assignee | Deadline
+------------ | ------------- | -------------
+? | Salih Demir | 18.03.2018 19:00
+? | Hüseyin Kılıç | 18.03.2018 19:00
+? | Hüseyin Kılıç | 18.03.2018 19:00
+? | Nedim Azgari | 18.03.2018 19:00
+? | Duran Serkan Kılıç | 18.03.2018 19:00
+? | Ahmet Can Ersöz | 18.03.2018 19:00
+? | Ahmet Can Ersöz | 18.03.2018 19:00
+
+# Week 7
+
+### General Information
+
+Item | Information
+------------ | -------------
+Date | 24.03.2018
+Time Interval | 14:30 - 17:30
+Location| Miligram Hisarüstü
+
+### Meeting Objectives
+
+* abc
+
+### Decisions
+
+* Tasd
+
+### Determined Tasks
+
+Task | Assignee | Deadline
+------------ | ------------- | -------------
+? | Salih Demir | 25.03.2018 19:00
+? | Hüseyin Kılıç | 25.03.2018 19:00
+? | Nedim Azgari | 25.03.2018 19:00
+? | Duran Serkan Kılıç | 25.03.2018 19:00
+? | Ahmet Can Ersöz | 25.03.2018 19:00
+? | Ahmet Can Ersöz | 25.03.2018 19:00
