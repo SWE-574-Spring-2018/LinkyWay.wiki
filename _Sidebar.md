@@ -4,6 +4,8 @@
 
 [User Scenarios](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/User-Scenarios)
 
+[System Architecture](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/System-Architecture)
+
 ## Standards and Policies
 
 [Project Standards](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Project-Standards)
