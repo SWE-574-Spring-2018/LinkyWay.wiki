@@ -29,3 +29,7 @@
 * A text may be notated at simple HTML page. (Suzan Üsküdarlı sends practice material to Piazza)
 * Selector standards (both for image andf text) must be researched W3C standards.  
 * Web Annotation Vocabulary must be studied. 
+
+## **Week 7**
+* Sequence diagrams must be prepared.
+
