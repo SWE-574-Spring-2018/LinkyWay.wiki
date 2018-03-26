@@ -32,4 +32,7 @@
 
 ## **Week 7**
 * Sequence diagrams must be prepared.
+* User interaction with page must be defined.
+* User scenario DB may be prepared as script. 
+
 
