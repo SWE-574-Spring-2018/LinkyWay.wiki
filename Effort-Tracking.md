@@ -270,9 +270,14 @@
   * __Status:__ ....
 
 >Nedim Azgari
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__
+    1. Class diagram is prepared.
+    2. Enitity layer of the code is studied. 
+    3. Relevant issues are opened. 
+  * __Category:__ Documentations, Design
+  * __Status:__ 
+    1. Effort tracking pages are updated.
+    2. There aren't any delays for the tasks above. 
 
 >Salih Demir
   * __Description:__
