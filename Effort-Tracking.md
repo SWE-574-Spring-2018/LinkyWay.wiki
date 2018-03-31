@@ -274,7 +274,7 @@
     1. Class diagram is prepared.
     2. Entity layer of the code is studied. 
     3. Relevant issues are opened. 
-  * __Category:__ Documentations, Design
+  * __Category:__ Documentation, Design
   * __Status:__ 
     1. Effort tracking pages are updated.
     2. There aren't any delays for the tasks above. 
