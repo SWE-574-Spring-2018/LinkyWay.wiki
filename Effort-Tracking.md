@@ -272,7 +272,7 @@
 >Nedim Azgari
   * __Description:__
     1. Class diagram is prepared.
-    2. Enitity layer of the code is studied. 
+    2. Entity layer of the code is studied. 
     3. Relevant issues are opened. 
   * __Category:__ Documentations, Design
   * __Status:__ 
