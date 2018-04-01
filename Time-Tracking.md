@@ -2,7 +2,7 @@
   <img width="259" height="143" src="https://raw.githubusercontent.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/img_hero.png">
 </p>
 
->### Week 1
+>### Week 1 (05.02.2018 - 11.02.2018)
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
@@ -19,7 +19,7 @@
 | Estimated Duration | <img width="16%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="18%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
->### Week 2
+>### Week 2 (12.02.2018 - 18.02.2018)
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
@@ -36,7 +36,7 @@
 | Estimated Duration | <img width="20%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="31%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
->### Week 3
+>### Week 3 (19.02.2018 - 25.02.2018)
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
@@ -53,7 +53,7 @@
 | Estimated Duration | <img width="12%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="12%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
->### Week 4
+>### Week 4 (26.02.2018 - 04.03.2018)
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
@@ -70,7 +70,7 @@
 | Estimated Duration | <img width="34%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="34%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
->### Week 5
+>### Week 5 (05.03.2018 - 11.03.2018)
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
@@ -87,7 +87,7 @@
 | Estimated Duration | <img width="38%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="39%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
->### Week 6
+>### Week 6 (12.03.2018 - 18.03.2018)
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
@@ -104,7 +104,7 @@
 | Estimated Duration | <img width="14%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="14%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
->### Week 7
+>### Week 7 (19.03.2018 - 25.03.2018)
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
@@ -121,7 +121,7 @@
 | Estimated Duration | <img width="8%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
 | Actual Duration | <img width="8%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
->### Week 8
+>### Week 8 (26.03.2018 - 01.04.2018)
 
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
