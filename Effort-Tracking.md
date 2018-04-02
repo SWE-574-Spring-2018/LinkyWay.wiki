@@ -233,9 +233,11 @@
   * __Status:__ ....
 
 >Hüseyin Kılıç
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Implement exception handling mechanism on backend for graceful handling of not found and internal server errors.
+    2. Create first draft for login page using Twitter single sign on functionality.
+  * __Category:__ Backend, Frontend
+  * __Status:__ Tasks are completed on time. Two new pages added for graceful exception handling and connect by twitter functionality is implemented.
 
 >Nedim Azgari
   * __Description:__ 
@@ -265,9 +267,10 @@
   * __Status:__ ....
 
 >Hüseyin Kılıç
-  * __Description:__ ....
-  * __Category:__ ....
-  * __Status:__ ....
+  * __Description:__ 
+    1. Integrate Research on Thymeleaf template rendering engine and integrate it with the project. Create a sample page to demonstrate its usage.
+  * __Category:__ Research, Developmnent
+  * __Status:__ Thymeleaf is successfully integrated to the project to be used on view pages.
 
 >Nedim Azgari
   * __Description:__
