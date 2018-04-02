@@ -93,16 +93,16 @@
 |---|---|---|---|
 | Ahmet Can Ersöz | 3 hours | 2 hours | 2 tasks opened, 2 tasks closed. |
 | Duran Serkan | hours | hours | tasks opened, tasks closed. |
-| Hüseyin Kılıç | hours | hours | tasks opened, tasks closed. |
+| Hüseyin Kılıç | 3 hours | 3 hours | 2 tasks opened, 2 tasks closed. |
 | Nedim Azgari | hours | hours | tasks opened, tasks closed. |
 | Salih Demir | 4 hours | 5 hours | 1 task opened, 1 task closed. |
-| **Overall** |**7 hours**|**7 hours**|**3 tasks opened, 3 tasks closed.**|
+| **Overall** |**10 hours**|**10 hours**|**5 tasks opened, 5 tasks closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
 ||[[images/img_timeline.png]]|
-| Estimated Duration | <img width="14%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
-| Actual Duration | <img width="14%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+| Estimated Duration | <img width="20%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="20%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
 >### Week 7 (19.03.2018 - 25.03.2018)
 
@@ -110,16 +110,16 @@
 |---|---|---|---|
 | Ahmet Can Ersöz | hours | hours | tasks opened, tasks closed. |
 | Duran Serkan | hours | hours | tasks opened, tasks closed. |
-| Hüseyin Kılıç | hours | hours | tasks opened, tasks closed. |
+| Hüseyin Kılıç | 2 hours | 2 hours | 1 tasks opened, 1 tasks closed. |
 | Nedim Azgari | hours | hours | tasks opened, tasks closed. |
 | Salih Demir | 4 hours | 4 hours | 2 tasks opened, 1 task closed. |
-| **Overall** |**4 hours**|**4 hours**|**2 tasks opened, 1 task closed.**|
+| **Overall** |**6 hours**|**6 hours**|**3 tasks opened, 2 task closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
 ||[[images/img_timeline.png]]|
-| Estimated Duration | <img width="8%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
-| Actual Duration | <img width="8%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
+| Estimated Duration | <img width="12%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_estimated_duration.svg"> |
+| Actual Duration | <img width="12%" height="10" src="https://cdn.rawgit.com/wiki/SWE-574-Spring-2018/Spring2018-SWE574/images/v_progress_actual_duration.svg"> |
 
 >### Week 8 (26.03.2018 - 01.04.2018)
 
