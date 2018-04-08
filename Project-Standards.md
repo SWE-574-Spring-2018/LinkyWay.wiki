@@ -38,5 +38,5 @@
 > Lint tools provided by the editor must be used before any release to create better builds with more standardized code!
 
 ## Issue Management Policy 
-Issue management policy goes here.
+
 * Each development task (issue) will have a unique identifier value. For example, a backend implementation task can have id _BE-101_. T
