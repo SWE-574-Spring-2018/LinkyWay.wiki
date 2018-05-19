@@ -2,10 +2,10 @@
 * **1.1)** User shall be able to login to system via Twitter.
 
 **2)** User shall create new nodes.
-* **2.1)** User shall provide a node name in order to create a new node.
-* **2.2)** System shall not permit duplicate node names.
-* **2.3)** User shall be able to search previously created nodes.  
-* **2.4)** User shall be able to see node's creator's Twitter account.  
+* **2.1)** User shall provide the name, desctiption and type of the node in order to create a new node.
+* **2.2)** System shall check whether a node with the same name and type exists.
+* **2.3)** System shall obstruct the creation of the node if another node with the same name and type exists.
+* **2.4)** User shall be able to search previously created nodes.
 
 **3)** User shall create new edges.
 * **3.1)** User shall be able to create an edge between two different nodes.
