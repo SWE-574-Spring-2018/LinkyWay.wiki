@@ -7,11 +7,11 @@
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
 | Ahmet Can Ersöz | 2 hours | 2 hours | 1 task opened, 1 task closed.|
-| Duran Serkan | hours | hours | task opened, tasks closed.|
+| Duran Serkan | 2 hours |  2 hours | task opened, tasks closed.|
 | Hüseyin Kılıç | 3 hours | 4 hours |4 task opened, 4 tasks closed.|
 | Nedim Azgari | hours | hours | task opened, tasks closed.|
 | Salih Demir | 3 hours| 3 hours| 2 task opened, 2 tasks closed.|
-| **Overall** |**8 hours**|**9 hours**|**7 tasks opened, 7 tasks closed.**|
+| **Overall** |**10 hours**|**11 hours**|**7 tasks opened, 7 tasks closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
@@ -24,11 +24,11 @@
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
 | Ahmet Can Ersöz | 3 hours | 3,5 hours | 2 tasks opened, 2 tasks closed. |
-| Duran Serkan | hours | hours | task opened, tasks closed. |
+| Duran Serkan | 2 hours | 2 hours | task opened, tasks closed. |
 | Hüseyin Kılıç | 4 hours | 6 hours |2 task opened, 2 tasks closed. |
 | Nedim Azgari | hours | hours | task opened, tasks closed. |
 | Salih Demir | 3 hours | 6 hours | 1 task opened, 1 tasks closed.|
-| **Overall** |**10 hours**|**15,5 hours**|**5 task opened, 5 task closed.**|
+| **Overall** |**12 hours**|**17,5 hours**|**5 task opened, 5 task closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
@@ -41,11 +41,11 @@
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
 | Ahmet Can Ersöz | 2 hours | 2 hours | 2 tasks opened, 2 tasks closed. |
-| Duran Serkan | hours | hours | task opened, tasks closed. |
+| Duran Serkan | 2 hours | 2 hours | task opened, tasks closed. |
 | Hüseyin Kılıç | 2 hours | 2 hours | 1 task opened, 1 tasks closed. |
 | Nedim Azgari | hours | hours | task opened, tasks closed. |
 | Salih Demir | 2 hours | 2 hours | 1 task opened, 1 tasks closed.|
-| **Overall** |**6 hours**|**6 hours**|**4 tasks opened, 4 tasks closed.**|
+| **Overall** |**8 hours**|**8 hours**|**4 tasks opened, 4 tasks closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
@@ -58,11 +58,11 @@
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
 | Ahmet Can Ersöz | 4 hours | 3 hours | 2 tasks opened, 2 tasks closed. |
-| Duran Serkan | hours | hours | task opened, tasks closed. |
+| Duran Serkan | 2 hours | 3 hours | task opened, tasks closed. |
 | Hüseyin Kılıç | 6 hours | 7 hours | 3 task opened, 3 tasks closed. |
 | Nedim Azgari | hours | hours | task opened, tasks closed. |
 | Salih Demir | 7 hours | 7 hours | 2 task opened, 2 tasks closed.|
-| **Overall** |**17 hours**|**17 hours**|**7 tasks opened, 7 tasks closed.**|
+| **Overall** |**19 hours**|**20 hours**|**7 tasks opened, 7 tasks closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
@@ -75,11 +75,11 @@
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
 | Ahmet Can Ersöz | 5 hours | 4.5 hours | 2 tasks opened, 2 tasks closed. |
-| Duran Serkan | hours | hours | task opened, tasks closed. |
+| Duran Serkan | 2 hours | 4 hours | task opened, tasks closed. |
 | Hüseyin Kılıç | 8 hours | 8 hours | 4 task opened, 1 tasks closed. |
 | Nedim Azgari | hours | hours | task opened, tasks closed. |
 | Salih Demir | 6 hours | 7 hours | 2 tasks opened, 2 tasks closed.|
-| **Overall** |**19 hours**|**19.5 hours**|**8 tasks opened, 5 tasks closed.**|
+| **Overall** |**21 hours**|**23.5 hours**|**8 tasks opened, 5 tasks closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
@@ -92,11 +92,11 @@
 |  | Estimated Duration | Actual Duration | Status |
 |---|---|---|---|
 | Ahmet Can Ersöz | 3 hours | 2 hours | 2 tasks opened, 2 tasks closed. |
-| Duran Serkan | hours | hours | tasks opened, tasks closed. |
+| Duran Serkan | 2 hours |  1 hours | tasks opened, tasks closed. |
 | Hüseyin Kılıç | 3 hours | 3 hours | 2 tasks opened, 2 tasks closed. |
 | Nedim Azgari | hours | hours | tasks opened, tasks closed. |
 | Salih Demir | 4 hours | 5 hours | 1 task opened, 1 task closed. |
-| **Overall** |**10 hours**|**10 hours**|**5 tasks opened, 5 tasks closed.**|
+| **Overall** |**12 hours**|**11 hours**|**5 tasks opened, 5 tasks closed.**|
 
 ||Overall Comparison In Hours|
 |---|---|
