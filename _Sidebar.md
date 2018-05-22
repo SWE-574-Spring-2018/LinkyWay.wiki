@@ -41,4 +41,4 @@
 
 [Setup Guide](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Setup-Guide)
 
-[Technical Documentation](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Technical-Documentation)
+[Known Issues](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Known-Issues)
