@@ -19,3 +19,8 @@
 
 **5)** User shall be able to connect nodes with tweets.
 * **5.1)** User shall not be able to connect node with same tweet more than once with same Twiter user.
+
+**6)** User shall be able to annotate tweets that are connected to any node.
+* **6.1)** User shall be able to annotate tweets with a free text.
+* **6.2)** User shall be able to annotate tweets with an image.
+  * **6.2.1)** User shall be able to annotate tweets with part of an image.
