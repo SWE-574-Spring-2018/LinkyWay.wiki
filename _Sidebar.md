@@ -6,6 +6,8 @@
 
 [System Architecture](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/System-Architecture)
 
+[Used APIs](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Used-APIs)
+
 ## Standards and Policies
 
 [Project Standards](https://github.com/SWE-574-Spring-2018/LinkyWay/wiki/Project-Standards)
