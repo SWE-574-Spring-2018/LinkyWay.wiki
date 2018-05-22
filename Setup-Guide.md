@@ -1,6 +1,8 @@
 ## Annotation Server
 Annotation Server Setup guideline can be found the following link: [Elucidate Server](https://github.com/dlcs/elucidate-server/blob/master/README.md)
 
+Elucidate server is a Web Annotation Standard compatible Http Server which runs on Apache Tomcat 8+.
+
 In order to support annotations. Following steps must be performing:
 
 1. This server must be up and running. 
