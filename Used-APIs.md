@@ -5,3 +5,51 @@
 
 ### WikiData API
 WikiData API is used for identify the elements in the system structure. Nodes can be seperated from each other with their WikiData contents which are provided by WikiData API. Relations between Nodes are also represented with WikiData properties.
+
+### Elucidate Server
+
+Elucidate Server is a Web Annotation Protocol compliant which is used as annotation API by the LinkyWay.
+
+http://a435e4c8.ngrok.io/annotation/w3c/eb57522b-3d6c-4374-9129-bf9f9cc6af8c/ is the address of the annotation container created for LinkyWay usage. The container Id is "eb57522b-3d6c-4374-9129-bf9f9cc6af8c". Sending a request with GET method to this address will result return a JSON-LD which contains annotations contained by the container.
+
+to create Annotation following example request can be used with `Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"` header field: 
+
+1. `{
+   "type":"Annotation",
+   "body":{
+      "type":"TextualBody",
+      "value":"https://www.wikidata.org/wiki/Q46611"
+   },
+   "@context":"http://www.w3.org/ns/anno.jsonld",
+   "target":{
+      "selector":{
+         "prefix":"Margaret Hamilton's keynote at #ICSE2018. She was an integral part of NASA's ",
+         "exact":"Apollo mission",
+         "type":"TextQuoteSelector",
+         "suffix":"."
+      },
+      "source":"https://twitter.com/xennygrimmato_/status/1003494674365968389"
+   }
+}`
+
+2. `{
+   "type":"Annotation",
+   "body":{
+      "type":"TextualBody",
+      "value":"https://www.wikidata.org/wiki/Q46611"
+   },
+   "@context":"http://www.w3.org/ns/anno.jsonld",
+   "target":{
+      "selector":{
+         "prefix":"",
+         "exact":"Margaret Hamilton",
+         "type":"TextQuoteSelector",
+         "suffix":"'s keynote at #ICSE2018. She was an integral part of NASA's Apollo mission."
+      },
+      "source":"https://twitter.com/xennygrimmato_/status/1003494674365968389"
+   }
+}`
+ 
+
+
+
