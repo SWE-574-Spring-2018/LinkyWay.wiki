@@ -4,18 +4,38 @@
 * **2) TweetNode Entitiy:** Users can relate a tweet with a node via TweetIDs. Content of the tweets is shown in UI through Twitter API.  
 
 ### WikiData API
-WikiData API is used for identify the elements in the system structure. Nodes can be seperated from each other with their WikiData contents which are provided by WikiData API. Relations between Nodes are also represented with WikiData properties.
+WikiData API is used to identify the elements in the system structure. Nodes can be separated from each other with their WikiData contents which are provided by WikiData API. Relations between Nodes are also represented with WikiData properties.
 
 ### Elucidate Server
-Elucidate Server is a Web Annotation Protocol compliant which is used as annotation API by the LinkyWay. 
+Elucidate Server is a Web Annotation Protocol compliant which is used as annotation API by the LinkyWay.
+
+**Disclaimer:** The annotation server used in following examples have been used for testing and templating purposes. The annotation server and relevant links may not be available at a later time.
 
 #### Retrieving Container's Annotations
-http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/ is the address of the annotation container created for LinkyWay usage. The container Id is "95fcfc10-fdb4-4125-b0f0-2565a7bb4df5". Sending a request with GET method to this address will result return a JSON-LD which contains annotations contained by the container.
+http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/ is the address of the annotation container created for LinkyWay usage. The container Id is "95fcfc10-fdb4-4125-b0f0-2565a7bb4df5". The following example GET request 'curl -XGET 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/' will result in returning a JSON-LD which contains annotations contained by the container.
 
 #### Annotation Creation
-to create Annotation following example POST request can be used with `Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"` header field to the annotation container: `http://localhost:8090/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/`
+To create Annotation following example POST requests can be used:
 
-1. `{
+1. `curl -XPOST -H 'Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"' -d '{
+   "type":"Annotation",
+   "body":{
+      "type":"TextualBody",
+      "value":"The first software engineer whose code ran on the moon."
+   },
+   "@context":"http://www.w3.org/ns/anno.jsonld",
+   "target":{
+      "selector":{
+         "prefix":"",
+         "exact":"Margaret Hamilton",
+         "type":"TextQuoteSelector",
+         "suffix":"'s keynote at #ICSE2018. She was an integral part of NASA's Apollo mission."
+      },
+      "source":"https://twitter.com/xennygrimmato_/status/1003494674365968389"
+   }
+}' 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
+
+2. `curl -XPOST -H 'Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"' -d '{
    "type":"Annotation",
    "body":{
       "type":"TextualBody",
@@ -31,27 +51,9 @@ to create Annotation following example POST request can be used with `Content-Ty
       },
       "source":"https://twitter.com/xennygrimmato_/status/1003494674365968389"
    }
-}`
-
-2. `{
-   "type":"Annotation",
-   "body":{
-      "type":"TextualBody",
-      "value":"https://www.wikidata.org/wiki/Q46611"
-   },
-   "@context":"http://www.w3.org/ns/anno.jsonld",
-   "target":{
-      "selector":{
-         "prefix":"",
-         "exact":"Margaret Hamilton",
-         "type":"TextQuoteSelector",
-         "suffix":"'s keynote at #ICSE2018. She was an integral part of NASA's Apollo mission."
-      },
-      "source":"https://twitter.com/xennygrimmato_/status/1003494674365968389"
-   }
-}`
+}' 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
  
 #### Retrieving Annotations by Source
-Sending a request with GET method to [http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value={source}&fields=source&strict=false](http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value=h&fields=source&strict=false) will result return a JSON-LD which contains annotations linked to the annotated source.
+The following example GET request curl -XGET '[http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value={source}&fields=source&strict=false](http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value=h&fields=source&strict=false)' will result in returning a JSON-LD which contains annotations linked to the annotated source.
 
 
