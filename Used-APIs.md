@@ -12,7 +12,8 @@ Elucidate Server is a Web Annotation Protocol compliant which is used as annotat
 **Disclaimer:** The annotation server used in following examples have been used for testing and templating purposes. The annotation server and relevant links may not be available at a later time.
 
 #### Retrieving Container's Annotations
-http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/ is the address of the annotation container created for LinkyWay usage. The container Id is "95fcfc10-fdb4-4125-b0f0-2565a7bb4df5". The following example GET request `curl -XGET 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'` will result in returning a JSON-LD which contains annotations contained by the container.
+http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/ is the address of the annotation container created for LinkyWay usage. The container Id is "95fcfc10-fdb4-4125-b0f0-2565a7bb4df5". The following example GET request will result in returning a JSON-LD which contains annotations contained by the container:
+`curl -XGET 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
 
 #### Annotation Creation
 To create Annotation following example POST requests can be used:
@@ -54,6 +55,8 @@ To create Annotation following example POST requests can be used:
 }' 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
  
 #### Retrieving Annotations by Source
-The following example GET request `curl -XGET '[http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value={source}&fields=source&strict=false](http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value=h&fields=source&strict=false)'` will result in returning a JSON-LD which contains annotations linked to the annotated source.
+The following example GET request will result in returning a JSON-LD which contains annotations linked to the annotated source:
+
+`curl -XGET '[http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value={source}&fields=source&strict=false](http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value=h&fields=source&strict=false)'`
 
 
