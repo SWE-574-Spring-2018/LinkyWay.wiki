@@ -14,7 +14,7 @@ Elucidate Server is a Web Annotation Protocol compliant which is used as annotat
 #### Creating Annotation Container
 Each annotation must be contained in an annotation container which must be publicly accessible and resposible from only containing annotations. The following example POST request will create an annotation container within the annotation server. The request will return a JSON-LD which includes container's id.
 
-`curl -XPOST -H 'Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"' -d '{
+`curl -X POST -H 'Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"' -d '{
   "@context": [
     "http://www.w3.org/ns/anno.jsonld",
     "http://www.w3.org/ns/ldp.jsonld"
@@ -24,17 +24,17 @@ Each annotation must be contained in an annotation container which must be publi
     "AnnotationCollection"
   ],
   "label": "A Container for Web Annotations"
-}' 'http://a435e4c8.ngrok.io/annotation/w3c/'`
+}' 'http://124ee39b.ngrok.io/annotation/w3c/'`
 
 #### Retrieving Container's Annotations
-http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/ is the address of the annotation container created for LinkyWay usage. The container Id is "95fcfc10-fdb4-4125-b0f0-2565a7bb4df5". The following example GET request will return a JSON-LD which contains annotations contained by the container:
+http://124ee39b.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/ is the address of the annotation container created for LinkyWay usage. The container Id is "95fcfc10-fdb4-4125-b0f0-2565a7bb4df5". The following example GET request will return a JSON-LD which contains annotations contained by the container:
 
-`curl -XGET 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
+`curl -X GET 'http://124ee39b.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
 
 #### Annotation Creation
 To create Annotation following example POST requests can be used:
 
-1. `curl -XPOST -H 'Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"' -d '{
+1. `curl -X POST -H 'Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"' -d '{
    "type":"Annotation",
    "body":{
       "type":"TextualBody",
@@ -50,9 +50,9 @@ To create Annotation following example POST requests can be used:
       },
       "source":"https://twitter.com/xennygrimmato_/status/1003494674365968389"
    }
-}' 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
+}' 'http://124ee39b.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
 
-2. `curl -XPOST -H 'Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"' -d '{
+2. `curl -X POST -H 'Content-Type: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"' -d '{
    "type":"Annotation",
    "body":{
       "type":"TextualBody",
@@ -68,11 +68,11 @@ To create Annotation following example POST requests can be used:
       },
       "source":"https://twitter.com/xennygrimmato_/status/1003494674365968389"
    }
-}' 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
+}' 'http://124ee39b.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
  
 #### Retrieving Annotations by Source
 The following example GET request will return a JSON-LD which contains annotations linked to the annotated source:
 
-`curl -XGET '[http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value={source}&fields=source&strict=false](http://a435e4c8.ngrok.io/annotation/w3c/services/search/body?value=h&fields=source&strict=false)'`
+`curl -X GET '[http://124ee39b.ngrok.io/annotation/w3c/services/search/body?value={source}&fields=source&strict=false](http://124ee39b.ngrok.io/annotation/w3c/services/search/body?value=h&fields=source&strict=false)'`
 
 
