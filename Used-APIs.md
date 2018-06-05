@@ -13,6 +13,7 @@ Elucidate Server is a Web Annotation Protocol compliant which is used as annotat
 
 #### Retrieving Container's Annotations
 http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/ is the address of the annotation container created for LinkyWay usage. The container Id is "95fcfc10-fdb4-4125-b0f0-2565a7bb4df5". The following example GET request will result in returning a JSON-LD which contains annotations contained by the container:
+
 `curl -XGET 'http://a435e4c8.ngrok.io/annotation/w3c/95fcfc10-fdb4-4125-b0f0-2565a7bb4df5/'`
 
 #### Annotation Creation
